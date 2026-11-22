@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:伊多良天狗</id>
+<title>伊多良天狗</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-5df7d0bc2644.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Being A “Hero” Is Too Much For A Socially Awkward, Introverted Sword Saint Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-being-a-hero-is-too-much-for-a-socially-awkward-introverted-sword-saint-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-being-a-hero-is-too-much-for-a-socially-awkward-introverted-sword-saint-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Being-A-Hero-Is-Too-Much-For-A-Socially-Awkward-Introverted-Sword-Saint-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Being-A-Hero-Is-Too-Much-For-A-Socially-Awkward-Introverted-Sword-Saint-Portada.webp"/>
+<author><name>伊多良天狗</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Artes marciales" label="Artes marciales"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">Charlie es una joven noble tan tímida que no puede hablar con nadie y cuyo único consuelo es practicar esgrima en secreto. Su vida cambia por completo cuando salva de unos asesinos a la emperatriz sagrada Laura, quien la recluta como su guardaespaldas personal. Ahora, esta chica con fobia social y habilidades conversacionales nulas —pero con un dominio absoluto de la espada— se ve arrastrada a una peligrosa y caótica aventura en la Santa Ciudad.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1wxBjbA_6TbjA2Wj3ANO_tg" type="text/html" title="Platinum Lily"/>
+</entry>
+</feed>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Ito Iino</id>
+<title>Ito Iino</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-49c5d3e815a3.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Troubles of Miss Nicola the Exorcist Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-troubles-of-miss-nicola-the-exorcist-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-troubles-of-miss-nicola-the-exorcist-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Troubles-of-Miss-Nicola-the-Exorcist-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Troubles-of-Miss-Nicola-the-Exorcist-Portada.webp"/>
+<author><name>Ito Iino</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Misterio" label="Misterio"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Tras una muerte prematura, una exorcista sintoísta se reencarna en otro mundo como la señorita Nicola von Weber. Y eso es solo el comienzo de sus problemas. El primer día de Nicola en su nueva escuela, se reencuentra con su amigo de la infancia, Sieghart. Ahora es un apuesto marqués que actúa como un niño mimado cuando está con ella, y a dondequiera que vaya, lo siguen extraños incidentes. Como ves, la belleza de Sieghart atrae tanto a las personas como a... admiradores de otro mundo. Por lo tanto, Nicola tiene que dejar los deberes a un lado y usar sus habilidades como exorcista para salvarlo, todo mientras intenta evitar su inevitable propuesta de matrimonio, ya que Sieghart juró una vez que nunca se casaría con nadie más que con ella. Y así continúa la ajetreada y embrujada vida de Nicola, con una pizca de romance que ella encuentra casi más molesto que a los propios fantasmas. Todo lo que Nicola quiere es una vida normal, y esta es la historia de cómo (intentará) conseguirla.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1NQwxBXjZfUFFpPRetpog8w" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

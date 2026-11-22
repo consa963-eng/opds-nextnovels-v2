@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Shoro</id>
+<title>Shoro</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-76a6f800d3cd.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Humans Are Way Too Naive Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-humans-are-way-too-naive-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-humans-are-way-too-naive-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Humans-Are-Way-Too-Naive-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Humans-Are-Way-Too-Naive-Portada.webp"/>
+<author><name>Shoro</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">¡Este mundo es el paraíso absoluto! Yo, Asuño, soy una súcubo que ha cruzado del inframundo al mundo humano como estudiante de intercambio. ¿Mi gran objetivo? ¡Fundar mi propio harén de hermosas chicas en una exclusiva academia femenina!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1RN79vmSGEzgy9kZ0sWwwiA" type="text/html" title="Platinum Lily"/>
+</entry>
+</feed>

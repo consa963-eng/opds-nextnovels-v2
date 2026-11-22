@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Acacia</id>
+<title>Acacia</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-97a9151c36f8.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Magical Girl Witch Trials Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-magical-girl-witch-trials-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-magical-girl-witch-trials-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Magical-Girl-Witch-Trials-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Magical-Girl-Witch-Trials-Portada.webp"/>
+<author><name>Acacia</name></author>
+<category term="Maduro" label="Maduro"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Seinen" label="Seinen"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">Mahou Shoujo no Majo Saiban sigue la brutal y oscura historia de trece chicas mágicas que despiertan encerradas en una misteriosa mansión. Para lograr la libertad, se ven obligadas a participar en un retorcido juego de supervivencia: cuando se comete un asesinato, deben investigar las pistas, debatir y votar en un juicio para condenar a la culpable a una ejecución pública, todo mientras descubren los oscuros secretos que las atan a ese lugar y a sus propias naturalezas egoístas.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1pi7iCEh-3cVsW_S-3XS9pQ" type="text/html" title="Platinum Lily"/>
+</entry>
+</feed>

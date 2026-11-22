@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Suzukure Koh</id>
+<title>Suzukure Koh</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-0160130078d2.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>A Stray Cat Took a Liking to Me, and I Somehow Ended Up Its Owner Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-a-stray-cat-took-a-liking-to-me-and-i-somehow-ended-up-its-owner-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-a-stray-cat-took-a-liking-to-me-and-i-somehow-ended-up-its-owner-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/A-Stray-Cat-Took-a-Liking-to-Me-and-I-Somehow-Ended-Up-Its-Owner-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/A-Stray-Cat-Took-a-Liking-to-Me-and-I-Somehow-Ended-Up-Its-Owner-Portada.webp"/>
+<author><name>Suzukure Koh</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">Es muy reservada. Pero una vez que entra en confianza, se vuelve completamente vulnerable.
+
+"…Parece que esa pequeña encontró a alguien que la acogiera".
+
+Riku Yunokawa, un estudiante de segundo año de preparatoria, y Suu Hayami, una hermosa y popular chica de otra escuela. Los dos, sin ninguna conexión entre sí, se conocen en un parque lluvioso gracias a un gato abandonado. Agachada frente a la caja de cartón vacía, empapada, su figura se parecía extrañamente a la de otro gato abandonado…
+
+Incapaz de soportar la mirada, Riku deja que Suu use su ducha. Aunque normalmente se comporta como un gato, ¿teme haberle tomado un cariño especial solo a Riku? Empieza a sentirse como en casa en su habitación y a dejar sus pertenencias atrás. Riku, que teme involucrarla, y Suu, que teme depender de los demás, comienzan a buscar una relación única. Esta es una novela costumbrista sobre un chico y una chica, ambos del tipo que pueden valerse por sí mismos.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/19TdyCSuEahhvaqLNEIuLYA" type="text/html" title="Underword Liella Novels"/>
+</entry>
+</feed>

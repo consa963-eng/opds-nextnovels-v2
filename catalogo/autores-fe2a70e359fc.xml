@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Koryuu Nozomu</id>
+<title>Koryuu Nozomu</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-fe2a70e359fc.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Sweet Reincarnation Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-sweet-reincarnation-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-sweet-reincarnation-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Sweet-Reincarnation-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Sweet-Reincarnation-Portada.webp"/>
+<author><name>Koryuu Nozomu</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">En el seno de una familia noble y empobrecida de un territorio mísero, nace un niño. Aquel muchacho, destinado a convertirse en el próximo señor feudal, lleva por nombre Pastry. Poseedor de un talento sin igual, en su vida pasada fue un pastelero con un futuro prometedor.
+
+Bandidos que atacan sin piedad, bestias salvajes que de pronto muestran sus colmillos, nobles astutos y malintencionados, y un feudo árido con escasa agua: una incontable cantidad de dificultades y pruebas caen sobre el muchacho. El apuesto y joven heredero se abre paso en este mundo de espadas y magia usando como armas su ingenio innato y su profundo amor por los dulces.
+
+¡Con la firme resolución de dibujar sonrisas a través de los dulces y apuntando a forjar un territorio rebosante de felicidad, el desafío del joven Pastry da inicio ahora! Los mejores dulces siempre vienen acompañados de las mejores historias. ¡Una fantasía clásica y dulce que cambiará el mundo! ¡Incluye dos historias cortas inéditas escritas especialmente para esta edición!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1KPC9VdePaa0JU1Xm6-KOHQ" type="text/html" title="SliperNovels"/>
+</entry>
+</feed>

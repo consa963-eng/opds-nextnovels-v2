@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:大入 圭</id>
+<title>大入 圭</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-e48382e09e3f.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Abyss-chan Is a Social Menace Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-abyss-chan-is-a-social-menace-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-abyss-chan-is-a-social-menace-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Abyss-chan-Is-a-Social-Menace-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Abyss-chan-Is-a-Social-Menace-Portada.webp"/>
+<author><name>大入 圭</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">Rakuna, con una capacidad de socialización nula y siendo una completa introvertida, se le ocurre la idea de volverse popular haciendo transmisiones de calabozos para así conseguir amigos. Para lograrlo, primero debe entrenar y adquirir el poder necesario para derrotar monstruos... Sin embargo, ¡la cueva a la que empieza a acudir bajo el pretexto de entrenar resulta ser un calabozo de dificultad especial de clase S conocido como el «Abismo»! Sin saber nada de esto, pasan 5 años y, al cumplir 16 años, ¡se dirige a su primer calabozo vistiendo su uniforme escolar! Aunque todos se preocupan por su «equipo gratuito» y su «imprudencia», ¡comienza a volverse viral de inmediato gracias a su fuerza descomunal...!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1YkP4owvQq_lj79A4WY3lzQ" type="text/html" title="Platinum Lily"/>
+</entry>
+</feed>

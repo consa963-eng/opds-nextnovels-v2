@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Hakume Tokoyo</id>
+<title>Hakume Tokoyo</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-b2b564394cf9.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>I Kinda Feel Like My Favorite Vtuber’s Love Is Getting a Bit Too Intense? Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-i-kinda-feel-like-my-favorite-vtubers-love-is-getting-a-bit-too-intense-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-i-kinda-feel-like-my-favorite-vtubers-love-is-getting-a-bit-too-intense-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Kinda-Feel-Like-My-Favorite-Vtubers-Love-Is-Getting-a-Bit-Too-Intense-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Kinda-Feel-Like-My-Favorite-Vtubers-Love-Is-Getting-a-Bit-Too-Intense-Portada.webp"/>
+<author><name>Hakume Tokoyo</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Tenrai Kagari es un joven apasionado por las VTubers que lleva apoyando a Mei Yoizuki desde su debut.
+
+Con el paso del tiempo, Mei se ha convertido en una VTuber extremadamente popular, superando el millón de suscriptores. Aunque Tenrai continúa siguiéndola, procura mantener cierta distancia para no interferir en su creciente éxito.
+
+Sin embargo, Mei parece prestarle una atención especial.
+
+Durante sus transmisiones, reconoce inmediatamente sus comentarios y expresa abiertamente sentimientos posesivos hacia él, llegando a afirmar que Tenrai es la persona destinada para ella.
+
+Los espectadores interpretan esas declaraciones como una broma recurrente y disfrutan de las interacciones entre ambos.
+
+El propio Tenrai también cree que se trata de una actuación para entretener al público.
+
+Pero pronto descubre que los sentimientos de Mei son completamente reales.
+
+Así comienza una comedia romántica en la que un fanático de las VTubers termina recibiendo el amor excesivamente intenso de su propia idol.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1xwLLcyuGqpJgSqnOIqs70A" type="text/html" title="Underword Liella Novels"/>
+</entry>
+</feed>

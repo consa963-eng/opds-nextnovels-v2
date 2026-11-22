@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Shinonome Rippuu</id>
+<title>Shinonome Rippuu</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-3d0e7c046ac0.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Rise of the Underdog at Princess Knight Academy Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-rise-of-the-underdog-at-princess-knight-academy-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-rise-of-the-underdog-at-princess-knight-academy-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Rise-of-the-Underdog-at-Princess-Knight-Academy-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Rise-of-the-Underdog-at-Princess-Knight-Academy-Portada.webp"/>
+<author><name>Shinonome Rippuu</name></author>
+<category term="Adulto" label="Adulto"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<content type="text">"¡Tómalo: todo este mundo! ¡Y esa pureza!"
+
+Kageruya es un joven completamente común tanto en apariencia como en habilidades. Sin embargo, se encuentra reencarnado en un mundo donde los valores morales sobre la castidad están completamente invertidos y las mujeres tienen el dominio absoluto.
+
+Para empeorar las cosas, casi inmediatamente al llegar, es catalogado como basura inútil por Luferia, la reina absoluta que gobierna este reino, y ¡¿es inscrito a la fuerza como un simple chico de mandados en la "Academia de Princesas Caballero"...?!
+
+Perseguido en la escuela por ser el único estudiante hombre, Kageruya descubre el sistema de "Duelos" de la academia, capaz de derrocar la jerarquía, donde el vencedor puede hacer lo que le plazca con el derrotado. Armado con esto y con su habilidad aparentemente "más débil", decide construir su propio ejército de harem. ¡Todo para que, algún día, pueda derrocar, y subyugar, a la propia Reina!
+
+¡La "vida sexual" en esta academia de un marginado de otro mundo comienza aquí, doblegando a las orgullosas princesas caballeros a su voluntad usando la habilidad más débil!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ZzKlFnMRBtCLfXFXSMN7zg" type="text/html" title="Shadow Translations"/>
+</entry>
+</feed>

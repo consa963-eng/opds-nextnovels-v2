@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Megumi Amane</id>
+<title>Megumi Amane</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-dd4f31406cd1.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>I’m Gonna Live with You Not Because My Parents Left Me Their Debt But Because I Like You Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-im-gonna-live-with-you-not-because-my-parents-left-me-their-debt-but-because-i-like-you-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-im-gonna-live-with-you-not-because-my-parents-left-me-their-debt-but-because-i-like-you-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Im-Gonna-Live-with-You-Not-Because-My-Parents-Left-Me-Their-Debt-But-Because-I-Like-You-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Im-Gonna-Live-with-You-Not-Because-My-Parents-Left-Me-Their-Debt-But-Because-I-Like-You-Portada.webp"/>
+<author><name>Megumi Amane</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">El estudiante Yuya Yoshizumi, que se ve obligado a pagar las deudas de sus padres, que han huido al extranjero, es salvado por su compañera de clase Kaede Hitotsuba, la hija del presidente de una empresa.
+
+La condición para eso es;
+
+“… ¡Tienes que vivir conmigo!”
+
+“... ¡¿Por qué?!”
+
+Y así empieza la vida con Kaede.
+
+Una chica tan linda que ganó el primer puesto en el concurso de belleza de estudiantes a nivel nacional, y que quiere bañarse junto a él y lavarle la espalda, dormir juntos, y aunque él se mantiene obstinado diciendo; “¡No, no, no me harás caer con eso!”, cuanto más se da cuenta de la sonrisa inocente que no muestra a nadie y de su lado que se esfuerza en secreto, más y más se enamora de Kaede......
+
+¡Una cohabitación llena de acontecimientos con una chica extremadamente linda, algo torpe y que se esfuerza mucho!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1X9FvBJ5WuWewVHnheXQiMg" type="text/html" title="Strange-Translations"/>
+</entry>
+</feed>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Satsuki Ao</id>
+<title>Satsuki Ao</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-598e510c60da.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>To Build a Secret Shadow Organization, I Trained Girls with the Pinnacle of Assassination Knowledge Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-to-build-a-secret-shadow-organization-i-trained-girls-with-the-pinnacle-of-assassination-knowledge-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-to-build-a-secret-shadow-organization-i-trained-girls-with-the-pinnacle-of-assassination-knowledge-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/To-Build-a-Secret-Shadow-Organization-I-Trained-Girls-with-the-Pinnacle-of-Assassination-Knowledge-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/To-Build-a-Secret-Shadow-Organization-I-Trained-Girls-with-the-Pinnacle-of-Assassination-Knowledge-Portada.webp"/>
+<author><name>Satsuki Ao</name></author>
+<category term="Fantasía" label="Fantasía"/>
+<content type="text">¡Entrena a un grupo de chicas rezagadas y crea una organización capaz de acabar con todos los malhechores! Leol, un asesino que posee conocimientos mágicos del más alto nivel, decide formar una organización que actúe desde las sombras para purgar el mal que se extiende por el país.
+
+¿Y los miembros que eligió son... seis chicas rezagadas que estudian en una academia de magia!?
+
+—¡Si pudiera engañar a mis enemigos con tanta elegancia como Sensei, quizá sería bastante genial!
+
+—¡Me gusta! ¡Te lo dejo a ti, Sensei! ¡Te seguiré hasta donde sea!
+
+—Yo... aprobé gracias a Sensei... y eso de verdad me hizo muy feliz.
+
+Bajo la tutela de Leol, los extraordinarios talentos que dormían en el interior de las chicas comienzan a florecer.
+
+Con el único deseo de recibir los elogios de Leol, las chicas compiten y se esfuerzan por mejorar y, antes de darse cuenta, terminan convirtiéndose en una enorme potencia temida incluso en el bajo mundo...!?
+
+¡Asesinato × instructor × poder abrumador!
+
+¡Una nueva fantasía da comienzo con toda su fuerza!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1rb0_UTkJbSYtPtHnnJtr9w" type="text/html" title="OX-MR Traducciones"/>
+</entry>
+</feed>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Kaisei Kikuchi</id>
+<title>Kaisei Kikuchi</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-32ab9867b109.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Reborn as an Aristocratic Scoundrel Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-reborn-as-an-aristocratic-scoundrel-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-reborn-as-an-aristocratic-scoundrel-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2025/09/Reborn-as-an-Aristocratic-Scoundrel-Portada-1.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2025/09/Reborn-as-an-Aristocratic-Scoundrel-Portada-1.webp"/>
+<author><name>Kaisei Kikuchi</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<content type="text">En este isekai lleno de acción, un jugador se reencarna en su juego de academia favorito... ¡pero como el villano! ¿Podrá cambiar el juego y evitar la ruina total?
+
+Bajo las circunstancias adecuadas, vivir mi siguiente vida en un juego de academia mágica podría haber sido emocionante. Pero renacer como Weiss Fancent, un antagonista secundario condenado al fracaso, no me preparó exactamente para triunfar en este mundo? Los exámenes de ingreso a la academia no tardarán en llegar, y supongo que la única forma de evitar el destino original de Weiss es asegurarme de ser lo suficientemente fuerte como para pasar por encima de mis futuros compañeros de clase. Suponiendo que la temible aventurera Milque Avitus acepte ayudarme a entrenar, ¿podré ponerme en forma a tiempo? ¿O serán los exámenes de ingreso el principio del fin, sin importar lo que haga?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1LOyz6ZknB5tXruG2OsGmKw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

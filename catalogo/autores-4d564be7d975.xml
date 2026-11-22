@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Minamoto Toka</id>
+<title>Minamoto Toka</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-4d564be7d975.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>My Big Sis is my Girlfriend and my Teacher and She’s Super Brocon! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-my-big-sis-is-my-girlfriend-and-my-teacher-and-shes-super-brocon-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-my-big-sis-is-my-girlfriend-and-my-teacher-and-shes-super-brocon-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/My-Big-Sis-is-my-Girlfriend-and-my-Teacher-and-Shes-Super-Brocon-Portada-1.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/My-Big-Sis-is-my-Girlfriend-and-my-Teacher-and-Shes-Super-Brocon-Portada-1.webp"/>
+<author><name>Minamoto Toka</name></author>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">Yuu es un chico algo tímido con un gran cariño por el tipo de "hermana mayor". Yurika es una belleza traviesa que, casualmente, siente debilidad por los "hermanos pequeños".
+
+Gracias al nuevo matrimonio de sus padres, estos dos viven oficialmente juntos.
+
+Uno pensaría que sus intereses de un solo episodio encajarían perfectamente, ¡pero piénsalo de nuevo! Mientras Yuu intenta desesperadamente mantenerse como un "buen chico" y no tocar nada de ella, ¡Yurika está haciendo todo lo posible para corromperle!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ZIBXZmlkqbVIf_Uw2JzeMA" type="text/html" title="Dōjō Novels"/>
+</entry>
+</feed>

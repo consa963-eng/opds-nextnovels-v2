@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Rachimu</id>
+<title>Rachimu</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-026dce1c4086.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Reincarnated as the Youngest of a Villainous Noble Family Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-reincarnated-as-the-youngest-of-a-villainous-noble-family-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-reincarnated-as-the-youngest-of-a-villainous-noble-family-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Reincarnated-as-the-Youngest-of-a-Villainous-Noble-Family-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Reincarnated-as-the-Youngest-of-a-Villainous-Noble-Family-Portada.webp"/>
+<author><name>Rachimu</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">¿Alterar la trama por completo gracias al poder supremo obtenido de mis conocimientos como jugador en mi vida pasada? ¡Una fantasía arrolladora y «sin igual» en la que un noble villano conquista el mundo exactamente como le place!
+
+La familia Balfont gobierna el reino en secreto dentro del RPG *Princess Sword*. He reencarnado como Alfis, un subjefe del juego y el más débil de todos los hermanos.
+
+Pero poseo el conocimiento de un jugador veterano. Aunque Alphis está destinado a ser derrotado a mitad de la historia, tiene el potencial de volverse más fuerte que cualquier otro personaje.
+
+¿Una vida tranquila? ¿Romance? ¡A quién le importa eso! Mi objetivo es convertirme en el más fuerte del mundo. Alfis, el subjefe, arrasará con todo a su paso... ¿no es acaso genial?
+
+Esta es mi historia: ¡la de alguien que reencarnó como un noble villano y conquista el mundo con un poder abrumador!
+
+"¡Lord Alfis, le amo!"
+
+"Le adoraré por el resto de mi vida..."
+
+Un momento... esto no es lo que debería haber pasado, ¿verdad?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1j0kCuyiFgWpRE1tEjW_rjA" type="text/html" title="Saitou Translations"/>
+</entry>
+</feed>

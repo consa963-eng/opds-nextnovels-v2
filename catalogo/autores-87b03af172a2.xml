@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Sasa Togoro</id>
+<title>Sasa Togoro</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-87b03af172a2.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The “Assassin” Girl Becomes the Bodyguard of a Duke’s Daughter Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-assassin-girl-becomes-the-bodyguard-of-a-dukes-daughter-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-assassin-girl-becomes-the-bodyguard-of-a-dukes-daughter-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Assassin-Girl-Becomes-the-Bodyguard-of-a-Dukes-Daughter-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Assassin-Girl-Becomes-the-Bodyguard-of-a-Dukes-Daughter-Portada.webp"/>
+<author><name>Sasa Togoro</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">Shurine es una chica que fue criada para servir como guardia y ha alcanzado el dominio de la espada. Sin embargo, es acusada falsamente de asesinar a la persona que custodiaba y se ve obligada a huir. Tras ser expulsada de su tierra natal, Shurine conoce a Lutetia, la hija de un duque cuya vida corre peligro tras verse envuelta en una disputa por la sucesión real. En el momento en que Lutetia es atacada por un asesino, Shurine le hace una propuesta: —Ando un poco corta de dinero. Si necesitas un guardia, te contrataré ahora mismo. ¡El encuentro de estas dos chicas determinará el destino del reino! ¡Comienza una fantasía de batallas con espada e intriga!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1HLUvQeOwOLCoL6UH_MxsvQ" type="text/html" title="Platinum Lily"/>
+</entry>
+</feed>

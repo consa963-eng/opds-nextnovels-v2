@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:autores:Hitsuji Tarou</id>
 <title>Hitsuji Tarou</title>
-<updated>2026-11-08T00:00:00Z</updated>
+<updated>2026-11-22T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-e116ecc10c89.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -48,5 +48,24 @@ Nota:
 <category term="Fantasía" label="Fantasía"/>
 <content type="text">Las historias paralelas se publicaron originalmente en la revista Dragon Magazine de Fantasia Bunko antes de ser compiladas en volúmenes. Cada volumen presenta una historia paralela original exclusiva del volumen en el que se publica.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1e5OsFqtOZRanhq-1K1wrsA" type="text/html" title="Dark Guild Fansub"/>
+</entry>
+<entry>
+<title>This Is the Wizard’s Secret Weapon Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-this-is-the-wizards-secret-weapon-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-this-is-the-wizards-secret-weapon-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/This-is-Wizards-Last-Card-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/This-is-Wizards-Last-Card-Portada.webp"/>
+<author><name>Hitsuji Tarou</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Misterio" label="Misterio"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">No se trata de fuerza. “Conviértete en un mago para vivir con alegría”.
+
+En busca de una vida más allá del combate, el espadachín Rix se inscribe en una academia de magia. A pesar de ser considerado no apto para la magia, Rix navega por la vida en el campus con pura destreza en el combate, esforzándose por captar una nueva forma de vida a través de su “magia” única.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/176Ybctt-7tNOhDlhtEGntQ" type="text/html" title="Dark Guild Fansub"/>
 </entry>
 </feed>

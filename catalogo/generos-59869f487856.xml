@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Recuentos de la vida</id>
 <title>Recuentos de la vida</title>
-<updated>2026-11-08T00:00:00Z</updated>
+<updated>2026-11-22T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-59869f487856.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -465,6 +465,22 @@ Un chico tranquilo y bondadoso x una belleza misteriosa y asertiva—
 
 ¿¡Una comedia romántica donde la heroína invade el mundo del protagonista!?</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1G3l6l9fn5wkGXwB7jT1ghQ" type="text/html" title="GS Translations"/>
+</entry>
+<entry>
+<title>Abyss-chan Is a Social Menace Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-abyss-chan-is-a-social-menace-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-abyss-chan-is-a-social-menace-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Abyss-chan-Is-a-Social-Menace-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Abyss-chan-Is-a-Social-Menace-Portada.webp"/>
+<author><name>大入 圭</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">Rakuna, con una capacidad de socialización nula y siendo una completa introvertida, se le ocurre la idea de volverse popular haciendo transmisiones de calabozos para así conseguir amigos. Para lograrlo, primero debe entrenar y adquirir el poder necesario para derrotar monstruos... Sin embargo, ¡la cueva a la que empieza a acudir bajo el pretexto de entrenar resulta ser un calabozo de dificultad especial de clase S conocido como el «Abismo»! Sin saber nada de esto, pasan 5 años y, al cumplir 16 años, ¡se dirige a su primer calabozo vistiendo su uniforme escolar! Aunque todos se preocupan por su «equipo gratuito» y su «imprudencia», ¡comienza a volverse viral de inmediato gracias a su fuerza descomunal...!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1YkP4owvQq_lj79A4WY3lzQ" type="text/html" title="Platinum Lily"/>
 </entry>
 <entry>
 <title>Accomplishments of the Duke’s Daughter Novela Ligera en Español</title>
@@ -1219,6 +1235,27 @@ Saeki Sayaka siempre ha sido un persona seria y reservada, que prefiere concentr
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1YH5hA-Pe6bGKBRaxg3g4yQ" type="text/html" title="Ferindrad"/>
 </entry>
 <entry>
+<title>Bofuri Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-bofuri-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-bofuri-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2023/01/01.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2023/01/01.webp"/>
+<author><name>Yuumikan</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Ciencia ficción" label="Ciencia ficción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">La historia se centra en Kaede Honjou, quien es invitada por su amiga Risa Shiramine para jugar un juego MMO de realidad virtual con ella. Si bien a Kaede no le gustan los juegos, lo que realmente le disgusta es tener dolor. Ella crea un personaje llamado Maple, y decide poner todos sus puntos en VIT para minimizar el dolor. Como resultado, se mueve lentamente, no puede usar magia, e incluso un conejo puede sacar lo mejor de ella. Pero resulta que ella adquiere una habilidad desconocida llamada «Defensa total» como resultado de poner todos sus puntos en VIT, así como una «Habilidad de contraataque» que funciona contra movimientos especiales. Ahora, con su gran habilidad para anular todo daño existente, se embarcara en el inicio de sus aventuras.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1APXF9tmVQFHkxhV-hO9WAw" type="text/html" title="Edgno traducciones"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1XmDXH3WfdtJ0Ex2lZ9v1bQ" type="text/html" title="Shinsengumi Translations"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1YH5hA-Pe6bGKBRaxg3g4yQ" type="text/html" title="Ferindrad"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1uuw4Ecm_EdzAUkpL48CddQ" type="text/html" title="Onigiri Novels"/>
+</entry>
+<entry>
 <title>Boku no Sensei wa, Houkago Kawaii Konyakusha Novela Ligera en Español</title>
 <id>https://nextnovels.com/boku-no-sensei-wa-houkago-kawaii-konyakusha-novela-ligera-en-espanol/</id>
 <updated>2026-10-21T00:00:00Z</updated>
@@ -1747,6 +1784,28 @@ Me encantaba pensar que la magia de creación era un éxito. Sin embargo, los ad
 
 Lo intenté... pero no pude crear nada. Sin embargo, mientras lo intentaba repetidamente, descubrí un secreto sobre la magia de creación. Además, utilizando la magia que he entrenado hasta ahora, ¡convertiré mi magia incompetente en magia útil!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1HbYXs2dHP52ADeOO3CoXIQ" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>Cooking with Wild Game Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-cooking-with-wild-game-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-cooking-with-wild-game-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Cooking-with-Wild-Game-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Cooking-with-Wild-Game-Portada.webp"/>
+<author><name>Eda</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Seinen" label="Seinen"/>
+<content type="text">El protagonista principal es Tsurumi Asuta. 17 años, estudiante de 2º de bachillerato.
+
+Trabajaba como aprendiz de cocinero en la [Tsurumi-ya], dirigida por su padre.
+
+Un día se produjo un incendio en la [Tsurumi-ya], y por el bien del preciado cuchillo de su padre [Santoku Houchou - del tipo japonés] corrió al interior para recuperarlo y así encontró su fin. Antes de darse cuenta, se despertó en un entorno desconocido. Entonces fue atacado por una bestia parecida a un jabalí, pero una chica llamada 'Ai Fa' del [Pueblo de Morihen] le salvó. Fue entonces cuando se dio cuenta de que realmente estaba en un mundo diferente...</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/16kKvKMWViFvSArBGrtjYTA" type="text/html" title="Light of the Dark"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1dD-27rR9iuSoAxgivi0aHw" type="text/html" title="World Project"/>
 </entry>
 <entry>
 <title>Cool na Megami-sama to Issho ni Sundara, Amayakashisugite Ponkotsu ni Shite Shimatta Ken ni Tsuite Novela Ligera en Español</title>
@@ -3466,6 +3525,19 @@ Esta es una historia sobre el avance de una hermosa chica que estaba a punto de 
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1zqBJQNzaOJSN1beHjuUkXQ" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
+<title>I Decided to Use the Girl Who’s Been Getting Cocky Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-i-decided-to-use-the-girl-whos-been-getting-cocky-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-i-decided-to-use-the-girl-whos-been-getting-cocky-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Decided-to-Use-the-Girl-Whos-Been-Getting-Cocky-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Decided-to-Use-the-Girl-Whos-Been-Getting-Cocky-Portada.webp"/>
+<author><name>Nano Aiuchi</name></author>
+<category term="Hentai" label="Hentai"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">Kiyu, una compañera de clase, es una chica con aspecto de princesa que cautiva a los chicos con su belleza y sus pechos excepcionalmente grandes. Aunque todo el mundo la admira, se ha vuelto un poco arrogante y se aprovecha de ello. Kota, que desde siempre había tenido esa impresión de ella, decide intentar conquistarla, pensando que sería divertido. Sin embargo, Kiyu se vuelve inesperadamente adicta al sexo con Kota, y a pesar de ser virgen, ¡¿se vuelve cada vez más agresiva?!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1AhVP6WbqHlXMKMJLpTxuUQ" type="text/html" title="Twintail Translations"/>
+</entry>
+<entry>
 <title>I Fell in Love with My Parallel World Self Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-i-fell-in-love-with-my-parallel-world-self-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -3600,6 +3672,34 @@ Mi hermana me pidió que le hiciera un favor. Parece que tengo que asistir a una
 <category term="Vida Escolar" label="Vida Escolar"/>
 <content type="text">Shuu es un miembro del club de literatura que no sabe escribir. Un día, recibe en su teléfono un misterioso mensaje de una chica llamada Eina, y a partir de ese impulsivo contacto, comienzan a intercambiar mensajes. Hablan de cosas como su interés compartido por las novelas y se vuelven cercanos. Sin embargo, cuando intentan conocerse, descubren una verdad impactante. Eina vive… ¡No en el presente, sino cinco años en el pasado! ¿¡Cómo se desarrollará su amor, al estar separados por cinco años…!?</content>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1n26QmJ-eeZYY1aLtyh5SLw" type="text/html" title="MiraiK"/>
+</entry>
+<entry>
+<title>I Kinda Feel Like My Favorite Vtuber’s Love Is Getting a Bit Too Intense? Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-i-kinda-feel-like-my-favorite-vtubers-love-is-getting-a-bit-too-intense-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-i-kinda-feel-like-my-favorite-vtubers-love-is-getting-a-bit-too-intense-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Kinda-Feel-Like-My-Favorite-Vtubers-Love-Is-Getting-a-Bit-Too-Intense-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/I-Kinda-Feel-Like-My-Favorite-Vtubers-Love-Is-Getting-a-Bit-Too-Intense-Portada.webp"/>
+<author><name>Hakume Tokoyo</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Tenrai Kagari es un joven apasionado por las VTubers que lleva apoyando a Mei Yoizuki desde su debut.
+
+Con el paso del tiempo, Mei se ha convertido en una VTuber extremadamente popular, superando el millón de suscriptores. Aunque Tenrai continúa siguiéndola, procura mantener cierta distancia para no interferir en su creciente éxito.
+
+Sin embargo, Mei parece prestarle una atención especial.
+
+Durante sus transmisiones, reconoce inmediatamente sus comentarios y expresa abiertamente sentimientos posesivos hacia él, llegando a afirmar que Tenrai es la persona destinada para ella.
+
+Los espectadores interpretan esas declaraciones como una broma recurrente y disfrutan de las interacciones entre ambos.
+
+El propio Tenrai también cree que se trata de una actuación para entretener al público.
+
+Pero pronto descubre que los sentimientos de Mei son completamente reales.
+
+Así comienza una comedia romántica en la que un fanático de las VTubers termina recibiendo el amor excesivamente intenso de su propia idol.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1xwLLcyuGqpJgSqnOIqs70A" type="text/html" title="Underword Liella Novels"/>
 </entry>
 <entry>
 <title>I Made the Girl I Liked My Maid, and Now She’s Secretly Doing Something in My Room Novela Ligera en Español</title>
@@ -4471,6 +4571,34 @@ Aunque ambos nos acercamos a la persona que más nos gusta, seguimos enredándon
 
 Este es el desenlace de un amor ya irreparable, peligroso al cien por cien, puro, malsano y complicado.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1MuCsatXjgKLrASu406slxw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>I’m Gonna Live with You Not Because My Parents Left Me Their Debt But Because I Like You Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-im-gonna-live-with-you-not-because-my-parents-left-me-their-debt-but-because-i-like-you-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-im-gonna-live-with-you-not-because-my-parents-left-me-their-debt-but-because-i-like-you-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Im-Gonna-Live-with-You-Not-Because-My-Parents-Left-Me-Their-Debt-But-Because-I-Like-You-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Im-Gonna-Live-with-You-Not-Because-My-Parents-Left-Me-Their-Debt-But-Because-I-Like-You-Portada.webp"/>
+<author><name>Megumi Amane</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">El estudiante Yuya Yoshizumi, que se ve obligado a pagar las deudas de sus padres, que han huido al extranjero, es salvado por su compañera de clase Kaede Hitotsuba, la hija del presidente de una empresa.
+
+La condición para eso es;
+
+“… ¡Tienes que vivir conmigo!”
+
+“... ¡¿Por qué?!”
+
+Y así empieza la vida con Kaede.
+
+Una chica tan linda que ganó el primer puesto en el concurso de belleza de estudiantes a nivel nacional, y que quiere bañarse junto a él y lavarle la espalda, dormir juntos, y aunque él se mantiene obstinado diciendo; “¡No, no, no me harás caer con eso!”, cuanto más se da cuenta de la sonrisa inocente que no muestra a nadie y de su lado que se esfuerza en secreto, más y más se enamora de Kaede......
+
+¡Una cohabitación llena de acontecimientos con una chica extremadamente linda, algo torpe y que se esfuerza mucho!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1X9FvBJ5WuWewVHnheXQiMg" type="text/html" title="Strange-Translations"/>
 </entry>
 <entry>
 <title>I’m in Love with the Gorilla Sitting Next to Me Novela Ligera en Español</title>
@@ -6247,6 +6375,39 @@ La convivencia con tres amigas de la infancia se vuelve cada vez más dulce a me
 <link rel="http://opds-spec.org/acquisition" href="https://www.facebook.com/profile.php?id=100083362014420" type="text/html" title="Tamashi's Project"/>
 </entry>
 <entry>
+<title>My Childhood Friend Seems to be The Main Heroine Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-my-childhood-friend-seems-to-be-the-main-heroine-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-my-childhood-friend-seems-to-be-the-main-heroine-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2024/02/Ore-no-Osananajimi-wa-Main-Heroine-Rashii-Portada.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2024/02/Ore-no-Osananajimi-wa-Main-Heroine-Rashii-Portada.jpg"/>
+<author><name>3pu</name></author>
+<category term="Drama" label="Drama"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Seinen" label="Seinen"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">La amiga de la infancia de Saito, Lily, es la belleza ideal que atrae a muchas personas.
+
+De hecho, retrocede en el tiempo y comienza una nueva vida por segunda vez.
+
+Aparentemente no conoció a Saito en sus dos vidas anteriores.
+
+Sin embargo, él ayudó a sanar el corazón de Lily, que inconscientemente estaba cayendo en una espiral de desesperanza.
+
+Además resolvió problemas o eventos que debieron ocurrir en la preparatoria a la que ambos asistían.
+
+Por otro lado, Lily, que se supone que es miembro de un harem romcom, sin darse cuenta había cambiado el destino.
+
+Pese a todo Lily le mostró una sonrisa a Saito junto a ella, quien se suponía que era sólo un mob
+
+“Bueno Saito, quiero ser tu heroína principal además de ser tu amiga de la infancia”
+
+¡La historia de comedia romántica de la heroína que retrocede en el tiempo por segunda vez para conquistar al mob ha comenzado!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1c6F7ldJCh3Mt9qaYkIfhVQ" type="text/html" title="Underword Liella Novels"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1SU0yJaD_u8afD2BVnaISWA" type="text/html" title="Tamashi's Project"/>
+</entry>
+<entry>
 <title>My Daughter Left the Nest and Returned an S-Rank Adventurer Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-my-daughter-left-the-nest-and-returned-an-s-rank-adventurer-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -6445,6 +6606,37 @@ Tiene la cara desencajada y los labios le tiemblan como si fuera a romperse. "Me
 
 ¡Una comedia de amor y apoyo juvenil —con sexo, sudor y purpurina— traída por el tándem más explosivo!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1IvnbnyzzeSP4yXxk2cbYOA" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>My Male Friends Are Too Close in This Chastity-Reversed Academy Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-my-male-friends-are-too-close-in-this-chastity-reversed-academy-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-my-male-friends-are-too-close-in-this-chastity-reversed-academy-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/My-Male-Friends-Are-Too-Close-in-This-Chastity-Reversed-Academy-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/My-Male-Friends-Are-Too-Close-in-This-Chastity-Reversed-Academy-Portada.webp"/>
+<author><name>Maiyo</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Harem" label="Harem"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">¿Reencarnar como el mejor amigo secundario del protagonista en un mundo con una proporción de población 1:99 entre hombres y mujeres? ¡Comienza la comedia romántica escolar más intensa y divertida, ambientada en un mundo de castidad invertida donde las mujeres se vuelven unas completas depredadoras!
+
+La proporción de población 1:99 entre hombres y mujeres.
+
+Un mundo de castidad invertida donde los hombres son protegidos al extremo como "tesoros nacionales".
+
+Un ex-oficinista treintañero que reencarnó en Tomoki Tachibana, el "mejor amigo secundario del protagonista" de un galge, planeaba aprovechar sus conocimientos del juego para disfrutar de una vida escolar tranquila y sin preocupaciones como personaje de relleno.
+
+Sin embargo, Tomoki tenía una historia oculta sumamente importante que jamás se mencionó en la trama principal del juego: ser el "agente más fuerte" encargado de proteger desde las sombras al protagonista, Haruhi Kannonzaki.
+
+A pesar de gozar de una popularidad abrumadora en público, Haruhi es un protagonista de buen corazón que carga con complejos sobre su propia "masculinidad" y sufre por las luchas de facciones entre las chicas. ¡Para proteger una juventud en la que Haruhi pueda sonreír, Tomoki decide aprovechar al máximo su "mentalidad de esclavo laboral de su vida pasada"!
+
+¡Sin importar cuán absurda sea la misión secreta, un ex-oficinista la cumplirá a la perfección!
+
+Con el poder de combate más fuerte y habilidades empresariales abrumadoras como armas, este mejor amigo secundario dominará desde las sombras este mundo de castidad invertida──.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Pd4YCLTNh7jmIdhLSQShXQ" type="text/html" title="SliperNovels"/>
 </entry>
 <entry>
 <title>My Part-Time Job Became a Hangout Spot for Losing Heroines Novela Ligera en Español</title>
@@ -7140,6 +7332,31 @@ Y así, mientras hacen el papel de falsos amantes, se encuentran enamorados el u
 <link rel="alternate" href="https://nextnovels.com/descargar-on-the-way-back-from-the-hero-novela-ligera-en-espanol/" type="text/html"/>
 <link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2025/11/On-The-Way-Back-From-The-Hero-Portada.jpg"/>
 <link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2025/11/On-The-Way-Back-From-The-Hero-Portada.jpg"/>
+<author><name>Sakaki Ichiro</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">El Héroe no sabía nada sobre los compañeros con los que derrotó al Rey Demonio...
+
+El Rey Demonio fue derrotado por el Héroe y sus cinco compañeros. Todo lo que quedaba era regresar a la capital, recibir su recompensa y ser aclamados como héroes. Sin embargo...
+
+—Absurdo. Ambas cosas me dan náuseas.
+
+Uno de sus compañeros, el arquero Jared, rechaza la idea y abandona el grupo. Es entonces cuando el Héroe Yuma se da cuenta por primera vez de que no sabía nada sobre aquellos con quienes había arriesgado la vida en su aventura: el sacerdote Graham, la hechicera Rauni, la paladín Leona y la exploradora Bonita...
+
+En el camino de regreso a la capital, terminan compartiendo sus historias personales, pero sus compañeros comienzan a revelar una impactante verdad tras otra...
+
+Una «fantasía de epílogo» que retrata la pérdida y el renacimiento del «Héroe».</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1DwEt1N1ZJiRVgc-QEGjKvA" type="text/html" title="Kai Sakura VENTO Translation"/>
+</entry>
+<entry>
+<title>On the Way Home After Defeating the Demon King Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-on-the-way-home-after-defeating-the-demon-king-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-on-the-way-home-after-defeating-the-demon-king-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2025/11/On-the-Way-Home-After-Defeating-the-Demon-King-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2025/11/On-the-Way-Home-After-Defeating-the-Demon-King-Portada.webp"/>
 <author><name>Sakaki Ichiro</name></author>
 <category term="Aventura" label="Aventura"/>
 <category term="Drama" label="Drama"/>
@@ -8137,6 +8354,19 @@ La suerte finalmente le sonríe cuando una aventurera experimentada reconoce su 
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1SRG0kKPVsZ0k9895Hh87Gw" type="text/html" title="World Project"/>
 </entry>
 <entry>
+<title>See You at That Site of Grace After Work Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-see-you-at-that-site-of-grace-after-work-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-see-you-at-that-site-of-grace-after-work-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/See-You-at-That-Site-of-Grace-After-Work-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/See-You-at-That-Site-of-Grace-After-Work-Portada.webp"/>
+<author><name>Hikami Keiichi</name></author>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Wataru Aida tiene dificultades para comunicarse, aunque de algún modo terminó trabajando en ventas. Su única fuente de alegría es jugar videojuegos, donde se sumerge en ese mundo y estudia guías de estrategia en línea a solas, en lugar de interactuar con otros jugadores. Sin embargo, todo cambia un día cuando su compañero veterano Reito Kashima lo sorprende mirando una página del juego que le obsesiona en ese momento y, en vez de regañarlo, ¡le pide a Wataru que lo ayude con Elden Ring! Mientras recorren juntos las Tierras Intermedias, tanto la carrera como la vida de Wataru empiezan a llevarlo por caminos que nunca creyó posibles…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/145SHvMPnesP0gejxFIKYQA" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
 <title>Seinaru Kishi no Ankoku Michi Novela Ligera en Español</title>
 <id>https://nextnovels.com/seinaru-kishi-no-ankoku-michi-novela-ligera-en-espanol/</id>
 <updated>2026-10-21T00:00:00Z</updated>
@@ -8865,6 +9095,24 @@ La historia, narrada por completo en primera persona por Hibiki, resulta muy fá
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1YGZBktPiU2SkHMym4zt8Uw" type="text/html" title="World Project"/>
 </entry>
 <entry>
+<title>Sweet Reincarnation Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-sweet-reincarnation-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-sweet-reincarnation-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Sweet-Reincarnation-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Sweet-Reincarnation-Portada.webp"/>
+<author><name>Koryuu Nozomu</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">En el seno de una familia noble y empobrecida de un territorio mísero, nace un niño. Aquel muchacho, destinado a convertirse en el próximo señor feudal, lleva por nombre Pastry. Poseedor de un talento sin igual, en su vida pasada fue un pastelero con un futuro prometedor.
+
+Bandidos que atacan sin piedad, bestias salvajes que de pronto muestran sus colmillos, nobles astutos y malintencionados, y un feudo árido con escasa agua: una incontable cantidad de dificultades y pruebas caen sobre el muchacho. El apuesto y joven heredero se abre paso en este mundo de espadas y magia usando como armas su ingenio innato y su profundo amor por los dulces.
+
+¡Con la firme resolución de dibujar sonrisas a través de los dulces y apuntando a forjar un territorio rebosante de felicidad, el desafío del joven Pastry da inicio ahora! Los mejores dulces siempre vienen acompañados de las mejores historias. ¡Una fantasía clásica y dulce que cambiará el mundo! ¡Incluye dos historias cortas inéditas escritas especialmente para esta edición!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1KPC9VdePaa0JU1Xm6-KOHQ" type="text/html" title="SliperNovels"/>
+</entry>
+<entry>
 <title>Taking My Reincarnation One Step at a Time Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-taking-my-reincarnation-one-step-at-a-time-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -9315,6 +9563,32 @@ Aunque normalmente es pasiva, por alguna razón, Chika se burla de Soma con una 
 
 ¡Una dulce y emocionante comedia romántica con un ángel travieso entretejida por confecciones!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1CleO-Vao7jHxoo8eqJ-A6g" type="text/html" title="World Project"/>
+</entry>
+<entry>
+<title>The Classroom of Love-Snatching Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-classroom-of-love-snatching-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-classroom-of-love-snatching-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/10/A-Story-of-Friction-in-the-World-with-a-Broken-Gender-Ratio-Portada.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/10/A-Story-of-Friction-in-the-World-with-a-Broken-Gender-Ratio-Portada.jpg"/>
+<author><name>Shiiru Tsukishima</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Harem" label="Harem"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">En un mundo especial donde la proporción entre hombres y mujeres es de 1:200, el joven Mizuki Touduo ingresa en la Academia Shirayuki, donde se reúnen los hijos de familias prestigiosas.
+
+Asignado a la clase K, la de menor nivel, Mizuki llega a comprender profundamente lo d1st0rsionadas que son las relaciones entre hombres y mujeres propias de un harem después de recuperar vagamente los recuerdos de su vida pasada a causa de un accidente.
+
+Un sistema social optimizado para una abrumadora diferencia numérica entre hombres y mujeres. Y una academia a la que asisten mujeres de gran belleza e inteligencia que han logrado obtener la oportunidad de conocer a los escasos hombres existentes.
+
+Lo que allí se desarrolla es una carrera definitiva de heroínas, en la que hermosas chicas se disputan a los hombres jugándose la vida, compitiendo mediante el número, la inteligencia, la capacidad física, las estrategias y las maniobras.
+
+A diferencia de los demás hombres, Mizuki posee una forma de pensar que no está condicionada por la posición social ni por el género. Tras conocer a las chicas de la clase A, terminará viéndose envuelto en una feroz lucha entre facciones...</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1_SaU44mYnoX-VNTkoi2OuQ" type="text/html" title="Tamashi's Project"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/162oHQSCvIJn24JkPHgrsbQ" type="text/html" title="SliperNovels"/>
 </entry>
 <entry>
 <title>The Cold and Aloof Transfer Student Turns the Master Key and Is Sweet After School Novela Ligera en Español</title>
@@ -10294,6 +10568,61 @@ Una historia sobre el p3c4do y el perdón, escrita con un brillo único por un t
 
 “Entonces ¿Te gustaría unirte al club de literatura?”</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1eEEDfQivxpDV2MCl7gzVXQ" type="text/html" title="Tamashi's Project"/>
+</entry>
+<entry>
+<title>The World’s Strongest Witch Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-worlds-strongest-witch-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-worlds-strongest-witch-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Worlds-Strongest-Witch-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Worlds-Strongest-Witch-Portada.webp"/>
+<author><name>Sakaki Mochimaru</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">Cuando Lorna manifiesta una habilidad completamente inútil, la tachan de vergüenza para su familia y la echan de casa. Sin dinero ni comida, está a punto de tocar fondo. Pero entonces, descubre cómo usar su habilidad de rango SSS, supuestamente sin valor, llamada “Internet”. Este talento, que es casi trampa, le da los conocimientos necesarios para reunir una cantidad ilimitada de objetos valiosos y conseguir fácilmente equipo raro. ¡Armada con un conocimiento divino, Lorna es libre de hacer lo que quiera! Si tan solo pudiera entender qué significa “lol”…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/10Vh7gOZ5s3T2QQ8chTEpog" type="text/html" title="Onigiri Novels"/>
+</entry>
+<entry>
+<title>There Are No Gals Who Won’t Fall for an Otaku! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-there-are-no-gals-who-wont-fall-for-an-otaku-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-there-are-no-gals-who-wont-fall-for-an-otaku-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/There-Are-No-Gals-Who-Wont-Fall-for-an-Otaku-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/There-Are-No-Gals-Who-Wont-Fall-for-an-Otaku-Portada.webp"/>
+<author><name>Baba Okina</name></author>
+<category term="Harem" label="Harem"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">—Oye, Otaku-kun… ¿qué piensas de mí?
+
+Masato Ashida es un otaku. Sin importar lo que los demás pensaran de él, jamás se avergonzó de lo que le gustaba y siempre vivió con la frente en alto. Así es este estudiante de preparatoria.
+
+Por supuesto, él también quiere enamorarse. Sin embargo, a su alrededor no hay más que gyarus que son exactamente lo opuesto a su tipo ideal.
+
+Julia Tsukishiro, una gyaru a la que le encanta burlarse de los otakus.
+
+Kogane Inuyashiki, una gyaru que menosprecia a los otakus.
+
+Yaiba Arisaka, una gyaru indiferente a los otakus.
+
+Para todas ellas, un otaku estaba completamente fuera de consideración como pareja romántica.
+
+O al menos, eso era lo que se suponía.
+
+Pero él no lo sabía.
+
+No sabía que mantenerse fiel a aquello que le gusta podía llegar a conmover el corazón de alguien.
+
+Mucho menos que eso terminaría haciendo que las tres gyarus cayeran por el…
+
+Seamos sinceros con aquello que nos gusta.
+
+Porque, si lo hacemos, una comedia romántica puede comenzar.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1kSljt4rFxW079_FcGc_oQA" type="text/html" title="OX-MR Traducciones"/>
 </entry>
 <entry>
 <title>There’s No Freaking Way I’ll be Your Lover! Unless… Novela Ligera en Español</title>

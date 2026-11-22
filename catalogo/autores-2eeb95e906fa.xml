@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Sakaki Mochimaru</id>
+<title>Sakaki Mochimaru</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-2eeb95e906fa.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The World’s Strongest Witch Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-worlds-strongest-witch-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-worlds-strongest-witch-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Worlds-Strongest-Witch-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Worlds-Strongest-Witch-Portada.webp"/>
+<author><name>Sakaki Mochimaru</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">Cuando Lorna manifiesta una habilidad completamente inútil, la tachan de vergüenza para su familia y la echan de casa. Sin dinero ni comida, está a punto de tocar fondo. Pero entonces, descubre cómo usar su habilidad de rango SSS, supuestamente sin valor, llamada “Internet”. Este talento, que es casi trampa, le da los conocimientos necesarios para reunir una cantidad ilimitada de objetos valiosos y conseguir fácilmente equipo raro. ¡Armada con un conocimiento divino, Lorna es libre de hacer lo que quiera! Si tan solo pudiera entender qué significa “lol”…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/10Vh7gOZ5s3T2QQ8chTEpog" type="text/html" title="Onigiri Novels"/>
+</entry>
+</feed>

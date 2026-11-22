@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Shinten-Shinchi</id>
+<title>Shinten-Shinchi</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-844147b023fa.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Reincarnator and the Goblin Maiden’s Happily Ever After Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-reincarnator-and-the-goblin-maidens-happily-ever-after-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-reincarnator-and-the-goblin-maidens-happily-ever-after-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Reincarnator-and-the-Goblin-Maidens-Happily-Ever-After-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Reincarnator-and-the-Goblin-Maidens-Happily-Ever-After-Portada.webp"/>
+<author><name>Shinten-Shinchi</name></author>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">Ginorious Adolni tiene un solo objetivo tras reencarnar en un nuevo mundo: encontrar a alguien con quien envejecer y casarse. Tras vivir casi un siglo sin haber tenido jamás una relación debido a su horrible aspecto, Ginorious anhela compañía desde lo más profundo de su corazón. La oportunidad se le presenta un día cuando recibe una propuesta de matrimonio con la hija del duque principal. Es una propuesta sorprendente para el hijo de un simple vizconde, hasta que descubre que todos los intentos de concertar un cortejo con nobles de mayor rango han fracasado, y por una sencilla razón: el aspecto de la hija, que le ha valido el apodo de la Doncella Duende. Pero Ginorious ve en ella a su antiguo yo y pronto descubre que posee un alma verdaderamente hermosa. Ginorious está decidido a usar todo lo que está en su mano, incluidos los conocimientos de su vida pasada, para hacerla feliz.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1_JySPH2lZtUzTa0WE3wvQw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

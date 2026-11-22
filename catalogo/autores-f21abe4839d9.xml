@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Cyclamen</id>
+<title>Cyclamen</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-f21abe4839d9.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>An Epic of a Mediocrity Reincarnated and Striving Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-an-epic-of-a-mediocrity-reincarnated-and-striving-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-an-epic-of-a-mediocrity-reincarnated-and-striving-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/An-Epic-of-a-Mediocrity-Reincarnated-and-Striving-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/An-Epic-of-a-Mediocrity-Reincarnated-and-Striving-Portada.webp"/>
+<author><name>Cyclamen</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">Itsuki es un joven que fue asesinado por un atacante al azar y reencarnó.
+
+El lugar donde reencarnó es un Japón donde existen los 《Ma》, monstruos que atacan a las personas——¡y además en el seno de un clan de 《Exorcistas》 que utilizan magia para exterminarlos!
+
+Los hijos de los exorcistas son un blanco fácil para los 《Ma》, y si eres débil, te volverán a matar.
+
+Por eso, Itsuki tomó una determinación: se volvería fuerte——para no volver a morir nunca más.
+
+Con el objetivo de ser el más fuerte, acumuló entrenamiento mágico desde que era un bebé…… hasta que se dio cuenta.
+
+「Rayos…… me pasé con el esfuerzo……」
+
+¡¿Se esforzó tanto que, a pesar de ser una persona común y corriente, se convirtió en el más fuerte?!
+
+¡Derrotando a cada monstruo con un poder fuera de serie, da inicio una fantasía de esfuerzo inigualable!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1bWZX8mQoPZsYMJINQOFS8w" type="text/html" title="SliperNovels"/>
+</entry>
+</feed>

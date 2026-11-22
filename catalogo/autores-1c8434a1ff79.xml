@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Hikami Keiichi</id>
+<title>Hikami Keiichi</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-1c8434a1ff79.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>See You at That Site of Grace After Work Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-see-you-at-that-site-of-grace-after-work-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-see-you-at-that-site-of-grace-after-work-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/See-You-at-That-Site-of-Grace-After-Work-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/See-You-at-That-Site-of-Grace-After-Work-Portada.webp"/>
+<author><name>Hikami Keiichi</name></author>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Wataru Aida tiene dificultades para comunicarse, aunque de algún modo terminó trabajando en ventas. Su única fuente de alegría es jugar videojuegos, donde se sumerge en ese mundo y estudia guías de estrategia en línea a solas, en lugar de interactuar con otros jugadores. Sin embargo, todo cambia un día cuando su compañero veterano Reito Kashima lo sorprende mirando una página del juego que le obsesiona en ese momento y, en vez de regañarlo, ¡le pide a Wataru que lo ayude con Elden Ring! Mientras recorren juntos las Tierras Intermedias, tanto la carrera como la vida de Wataru empiezan a llevarlo por caminos que nunca creyó posibles…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/145SHvMPnesP0gejxFIKYQA" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

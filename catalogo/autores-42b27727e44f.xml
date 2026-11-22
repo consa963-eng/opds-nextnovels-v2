@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Kurokata</id>
+<title>Kurokata</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-42b27727e44f.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Wrong Way to Use Healing Magic Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-wrong-way-to-use-healing-magic-novela-ligera-en-espanol/</id>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-wrong-way-to-use-healing-magic-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/05/The-Wrong-Way-to-Use-Healing-Magic-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/05/The-Wrong-Way-to-Use-Healing-Magic-Portada.webp"/>
+<author><name>Kurokata</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">Usato, un estudiante de secundaria como cualquier otro, se encuentra por casualidad con dos compañeros de clase después de clases un día lluvioso. De repente, los tres quedan envueltos en un círculo mágico y son transportados a un mundo de fantasía. Solo hay un pequeño problema: ¡a Usato simplemente lo arrastraron por accidente! Además de eso, Usato descubre que es capaz de usar magia curativa, una afinidad increíblemente rara en este nuevo mundo. Ahora Usato debe pasar sus días con los matones del equipo de rescate, luchando contra su régimen de entrenamiento infernal y aprendiendo a usar la magia curativa de manera incorrecta. ¡Prepárate para una fantasía excéntrica de otro mundo llena de comedia y combate!
+
+¡Un estudiante de preparatoria común y corriente descubre que es todo menos eso en un mundo de magia!
+
+Ken Usato no era más que una cara entre la multitud hasta que una misión de rescate en un día lluvioso lo catapultó a él y a sus populares compañeros de clase a un reino fantástico. Pero mientras ellos están destinados a hazañas heroicas, Usato descubre que se le ha endosado un tipo diferente de poder: ¡la magia curativa! Ahora, un líder sádico lo obliga a seguir un régimen de entrenamiento brutal, todo para dominar la forma incorrecta de usar sus habilidades.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1TWAnM4S5Fx923kNyNJsKIA" type="text/html" title="Akira Light Novels"/>
+</entry>
+</feed>
