@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Supernatural</id>
 <title>Supernatural</title>
-<updated>2026-11-22T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-03a6e6da11bc.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -5463,6 +5463,21 @@ La historia sigue a un chico llamado Muoru, quién fue arrestado injustamente y 
 
 Nuestro héroe se despierta un día en un mundo completamente nuevo... ¡pero su nueva vida no viene con habilidades de lucha ni poderes mágicos, ni siquiera con brazos y piernas! Renace como un huevo indefenso, atrapado en un bosque desconocido rodeado de bestias aterradoras y hambrientas. Pero los huevos eclosionan, las crías crecen y los comienzos humildes pueden llevar a algo grande. Hará todo lo posible por convertirse en el dragón más fuerte de todos los tiempos, ¡y ningún mísero caparazón se interpondrá en su camino!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1DaW20iWb98eQXTtUr99VpA" type="text/html" title="R-LN"/>
+</entry>
+<entry>
+<title>The Accessory Shop of the Lost and Stray Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-accessory-shop-of-the-lost-and-stray-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-accessory-shop-of-the-lost-and-stray-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Accessory-Shop-of-the-Lost-and-Stray-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Accessory-Shop-of-the-Lost-and-Stray-Portada.webp"/>
+<author><name>高里椎奈</name></author>
+<category term="Misterio" label="Misterio"/>
+<category term="Supernatural" label="Supernatural"/>
+<content type="text">La puerta que abrió el chico, por alguna razón, daba a una tienda de accesorios. Ante él, que no recordaba el camino por el que había venido, apareció el dueño de la tienda: un hombre insensible, huraño y, para colmo, con cero habilidades para la vida cotidiana. ¡¿Y a su lado, un lobo que habla?! Los clientes que llegan también son todos bastante excéntricos. Incluso si le preguntas al dueño dónde está ubicada la tienda, solo obtienes respuestas vagas y evasivas. «Niño perdido, voy a adivinar de dónde vienes». ...En medio de toda esta irracionalidad, ¡ha comenzado un extraño juego!
+
+Nota: Debido a la naturaleza de la obra y su presentación, la versión digital ha sido maquetada en formato de texto vertical. Además, algunas páginas han sido modificadas.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Nn8hybqPG8zXLi4TAsWV0w" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>The Book: JoJo's Bizarre Adventure 4th Another Day Novela Ligera en Español</title>

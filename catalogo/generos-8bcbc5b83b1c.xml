@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Aventura</id>
 <title>Aventura</title>
-<updated>2026-11-22T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-8bcbc5b83b1c.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -7019,6 +7019,27 @@ La historia del personaje principal, que se ha convertido en un señor vicioso q
 <link rel="http://opds-spec.org/acquisition" href="https://terabox.com/s/10YNX6FJVj1yC_F0gA-TqOQ" type="text/html" title="Max power fansub"/>
 </entry>
 <entry>
+<title>Opera Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<author><name>Kurihara Chihiro</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<content type="text">El elenco está completo: un joven espadachín y boticario que carga con una enfermedad; un misterioso poeta de belleza perfecta; una chica de un grupo de asesinos que va tras el joven.
+
+El escenario está listo: un mundo que, tras ser destruido una vez por quien es llamado «el Rey del Mundo» y por un dios con forma de ave, fue revivido. Buscando la inmortalidad, el sentido de vivir y el amor, su largo viaje ha comenzado.
+
+¡Eternidad, he aquí que se alza el primer acto!
+
+¡Aclamada unánimemente por todos los jueces, ganadora del Premio de Excelencia en el 3.er Premio de Novela Kadokawa Beans!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/125lNCebWnFjv0enqMR7-Og" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
 <title>Orc Eroica Novela Ligera en Español</title>
 <id>https://nextnovels.com/orc-eroica-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -9927,6 +9948,21 @@ O al menos eso se suponía, pero de alguna manera su viaje ha dado un giro inesp
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1lQ8BKQ86-WeNxGxlt9ac5w" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
+<title>The Frontier Lord Begins with Zero Subjects Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-frontier-lord-begins-with-zero-subjects-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-frontier-lord-begins-with-zero-subjects-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Frontier-Lord-Begins-with-Zero-Subjects-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Frontier-Lord-Begins-with-Zero-Subjects-Portada.webp"/>
+<author><name>Fuurou</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Dias por fin regresa a casa tras décadas de guerra. Es aclamado como héroe y recibe de inmediato su propio dominio… que resulta ser poco más que llanuras vacías. Población: cero. Dias, que solo ha conocido la batalla, no sabe qué hacer. ¿Cómo se supone que sobrevivirá, y mucho menos que convertirá su territorio en un dominio próspero y floreciente, cuando no hay más que hierba hasta donde alcanza la vista? Por suerte para Dias, una chica con cuernos llamada Alna está a punto de mostrarle que en esas llanuras hay más de lo que parece.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1o1eGHsxrEg0SYwKU8Rw-Sg" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
 <title>The Funeral Flame Blade and the Immortal Witch Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-the-funeral-flame-blade-and-the-immortal-witch-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -11116,6 +11152,24 @@ Su relación, fortalecida física y mentalmente por la hechicería de Shen Hu, c
 
 *Tsurune hace referencia al «sonido de la cuerda del arco al vibrar».</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1t665Jx23bvR7cgwpw4WmyQ" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>Twisting the Arm of Fate with Cheat Magic!! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-twisting-the-arm-of-fate-with-cheat-magic-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-twisting-the-arm-of-fate-with-cheat-magic-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Twisting-the-Arm-of-Fate-with-Cheat-Magic-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Twisting-the-Arm-of-Fate-with-Cheat-Magic-Portada.webp"/>
+<author><name>Tsukiyo Rui</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Invocado desde otro mundo, Souji era el mago más poderoso. Esto se debe a que toda la teoría mágica que desarrolló en el juego se hizo realidad. Además, Souji conocía los "eventos" que ocurrirían a partir de ahora. Este mundo avanza de acuerdo con la historia del juego.
+
+Souji rescata a muchas hermosas heroínas de su miserable destino, una tras otra. Como su belleza y habilidades no tienen nada que envidiar, se convierten en las "compañeras" de Souji. La teoría mágica más poderosa y el mejor grupo de bishoujo. ¡Souji, quien posee todos los elementos para convertirse en el más fuerte, avanza sin detenerse! ¡Esta es la historia de su ascenso hacia la trascendencia más absoluta!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/11mxLVR4tHLAxx1csZnPjaw" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>Uchi no Musume Novela Ligera en Español</title>

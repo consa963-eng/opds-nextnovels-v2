@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Kurihara Chihiro</id>
+<title>Kurihara Chihiro</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-7a56a6fe7651.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Opera Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<author><name>Kurihara Chihiro</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<content type="text">El elenco está completo: un joven espadachín y boticario que carga con una enfermedad; un misterioso poeta de belleza perfecta; una chica de un grupo de asesinos que va tras el joven.
+
+El escenario está listo: un mundo que, tras ser destruido una vez por quien es llamado «el Rey del Mundo» y por un dios con forma de ave, fue revivido. Buscando la inmortalidad, el sentido de vivir y el amor, su largo viaje ha comenzado.
+
+¡Eternidad, he aquí que se alza el primer acto!
+
+¡Aclamada unánimemente por todos los jueces, ganadora del Premio de Excelencia en el 3.er Premio de Novela Kadokawa Beans!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/125lNCebWnFjv0enqMR7-Og" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

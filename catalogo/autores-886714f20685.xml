@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Yuki Kashirome</id>
+<title>Yuki Kashirome</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-886714f20685.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Fired? But I Maintain All the Software! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-fired-but-i-maintain-all-the-software-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-fired-but-i-maintain-all-the-software-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Fired-But-I-Maintain-All-the-Software-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Fired-But-I-Maintain-All-the-Software-Portada.webp"/>
+<author><name>Yuki Kashirome</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">En su día, Ai Sato era la única ingeniera encargada del mantenimiento de los sistemas de su empresa, hasta que un día la despidieron sin previo aviso. (Al parecer, al nuevo director ejecutivo no le hace gracia el cosplay en el trabajo... ¡Qué falta de respeto!). Quejarse no paga las facturas, así que Ai se dispone a buscar un nuevo empleo, pero termina topándose con un viejo amigo, Kenta Suzuki, quien da la casualidad de que necesita un socio. Juntos, montarán una escuela de programación para personas que de verdad lo necesitan. Su primer alumno es, cómo no... ¿un oficinista que espera mejorar su relación con su familia? Cada nuevo alumno que llega parece estar agobiado por las expectativas de la sociedad actual: desde una mujer estresada y decidida a demostrar su valía en el trabajo, hasta un joven sin empleo que quiere cumplir el sueño de su madre, entre otros. Si Ai quiere sacar lo mejor de ellos, ¡tendrá que enseñarles no solo habilidades de programación, sino también a cómo ganar confianza en sí mismos!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1E8byA7RSv8LLt_61pBlQPQ" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

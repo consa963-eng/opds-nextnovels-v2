@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Taube Sadato</id>
+<title>Taube Sadato</title>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-fa769867e662.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>White Necromancer and Black Necromancer Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-white-necromancer-and-black-necromancer-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-white-necromancer-and-black-necromancer-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/White-Necromancer-and-Black-Necromancer-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/White-Necromancer-and-Black-Necromancer-Portada.webp"/>
+<author><name>Taube Sadato</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Un poco… o más bien, tremendamente pervertido, el estudiante de segundo año de preparatoria Fuji Yuma, revivió como zombi tras una muerte accidental. Quien lo resucitó fue Takamine Yukiji, una buena nigromante del clan Shironecro — ella le explica que el tesoro secreto heredado de su padre, el "Necronomicón", es codiciado por el nigromante malvado Kuronecro, y que Yuma se vio envuelto en el asunto y terminó muriendo. Entonces Yukiji le ordena: «Debes vivir conmigo» para protegerlo. Yuma se alegra pensando «¡¿Vivir con una chica = dejar de ser virgen?!», pero al saber que «satisfacer sus deseos = alcanzar el nirvana inmediatamente», se retuerce de angustia. Sōfaia, la hija de la prestigiosa familia Axelrod de los Shironecro, también se une al grupo, y lo que deberían ser días rosados rodeado de chicas lindas… ¿¡resulta que no!?
+
+¡Obra ganadora del Gran Premio en la 17.ª edición de los Premios Dengeki de Novela!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ihAXXilba_3Kjdgawx-4sw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

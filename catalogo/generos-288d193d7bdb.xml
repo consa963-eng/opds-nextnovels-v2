@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Yaoi</id>
 <title>Yaoi</title>
-<updated>2026-11-22T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-288d193d7bdb.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -618,6 +618,24 @@ Dulce y doloroso, el romance de un adulto.</content>
 <category term="Yaoi" label="Yaoi"/>
 <content type="text">«Amor no correspondido» cuenta la historia de Mikasa, un chico de corazón puro pero despistado, devoto y sincero, y su compleja relación con su antiguo compañero de clase Yoshimoto, un tsundere que, a pesar de su actitud hosca, toma la iniciativa en su incipiente romance después de que Mikasa anuncia inesperadamente sus planes de casarse.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1kX3-blhTLp1IQCeNpMEIZg" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>When It Rains, It Pours Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-when-it-rains-it-pours-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-when-it-rains-it-pours-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/When-It-Rains-It-Pours-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/When-It-Rains-It-Pours-Portada.webp"/>
+<author><name>Michi Ichiho</name></author>
+<category term="Drama" label="Drama"/>
+<category term="Romance" label="Romance"/>
+<category term="Yaoi" label="Yaoi"/>
+<content type="text">Dos desconocidos encuentran refugio el uno en el otro cuando un intercambio anónimo despierta una amistad. Pero ¿puede convertirse en algo más? Una light novel Boys’ Love que demuestra que toda tormenta conduce a días más brillantes.
+
+Hagiwara Kazuaki, que vive la vida “normal” de un trabajador, está preocupado por la distancia que crece entre él y su novia, con quien convive. Mientras tanto, su compañero de trabajo, Nakarai Sei, suspira en silencio por su compañero de piso y amigo de la infancia. Un día, un correo enviado por error provoca un intercambio anónimo entre Hagiwara y Nakarai, que da lugar a una amistad extraña pero reconfortante, construida sobre frustraciones y ansiedades compartidas.
+
+Al menos al principio. El secreto compartido de Hagiwara y Nakarai pronto florece en algo más: una pasión que amenaza con consumirlos a ambos. Si sus turbulentos sentimientos corren en busca de una salida, ¿la encontrarán el uno en el otro? ¿Y hará estallar sus vidas?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/19UphPWXvdQesS0003vDi8w" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>When the Magic Wears Off… Novela Ligera en Español</title>

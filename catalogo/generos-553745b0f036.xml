@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Drama</id>
 <title>Drama</title>
-<updated>2026-11-22T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-553745b0f036.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -3421,6 +3421,20 @@ Era un piloto de pruebas para un arma experimental contra las Bestias Falsas que
 <category term="Vida Escolar" label="Vida Escolar"/>
 <content type="text">Cuando un jugador empedernido descarga una actualización que lo transporta a su juego favorito, Dungeon Explorer Chronicles, espera encontrarse con chicas guapas y combates épicos. Empieza como estudiante en Adventurers' High, la mejor escuela para aventureros en ciernes, ansioso por sumergirse en la fantástica mazmorra que ha aparecido en el Japón actual. ¡Pero una mirada al espejo destroza sus sueños de ser un tipo duro! Ha entrado en el juego como Piggy, el villano obeso que todos aman odiar y cuya obsesión acosadora por su renuente prometida le lleva a la perdición. Con matones elitistas merodeando por los pasillos de la escuela y aventureros despiadados acechando en la mazmorra, nuestro héroe tiene que actuar rápido para perder peso y subir de nivel si quiere sobrevivir y liberarse de su destino predeterminado. Gracias a su incomparable conocimiento del juego, está listo para aprovechar todos los trucos y convertirse en el héroe más grande y desconocido del mundo.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/12Y-PAlA9sBPBJ1tgYEUiLg" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
+<title>Fired? But I Maintain All the Software! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-fired-but-i-maintain-all-the-software-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-fired-but-i-maintain-all-the-software-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Fired-But-I-Maintain-All-the-Software-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Fired-But-I-Maintain-All-the-Software-Portada.webp"/>
+<author><name>Yuki Kashirome</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<content type="text">En su día, Ai Sato era la única ingeniera encargada del mantenimiento de los sistemas de su empresa, hasta que un día la despidieron sin previo aviso. (Al parecer, al nuevo director ejecutivo no le hace gracia el cosplay en el trabajo... ¡Qué falta de respeto!). Quejarse no paga las facturas, así que Ai se dispone a buscar un nuevo empleo, pero termina topándose con un viejo amigo, Kenta Suzuki, quien da la casualidad de que necesita un socio. Juntos, montarán una escuela de programación para personas que de verdad lo necesitan. Su primer alumno es, cómo no... ¿un oficinista que espera mejorar su relación con su familia? Cada nuevo alumno que llega parece estar agobiado por las expectativas de la sociedad actual: desde una mujer estresada y decidida a demostrar su valía en el trabajo, hasta un joven sin empleo que quiere cumplir el sueño de su madre, entre otros. Si Ai quiere sacar lo mejor de ellos, ¡tendrá que enseñarles no solo habilidades de programación, sino también a cómo ganar confianza en sí mismos!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1E8byA7RSv8LLt_61pBlQPQ" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>Flower Flower Dragon Novela Ligera en Español</title>
@@ -8521,6 +8535,27 @@ Desde ahora, quiero reescribir esa historia.
 
 Esta es la historia de cómo, yo, cambio la gris juventud de mi esposa para teñirla con mis colores.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/17XPXseMvoH9Rh3ZqTU6Wxw" type="text/html" title="Tamashi's Project"/>
+</entry>
+<entry>
+<title>Opera Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-opera-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/Opera-Portada.webp"/>
+<author><name>Kurihara Chihiro</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<content type="text">El elenco está completo: un joven espadachín y boticario que carga con una enfermedad; un misterioso poeta de belleza perfecta; una chica de un grupo de asesinos que va tras el joven.
+
+El escenario está listo: un mundo que, tras ser destruido una vez por quien es llamado «el Rey del Mundo» y por un dios con forma de ave, fue revivido. Buscando la inmortalidad, el sentido de vivir y el amor, su largo viaje ha comenzado.
+
+¡Eternidad, he aquí que se alza el primer acto!
+
+¡Aclamada unánimemente por todos los jueces, ganadora del Premio de Excelencia en el 3.er Premio de Novela Kadokawa Beans!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/125lNCebWnFjv0enqMR7-Og" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>Ore ga Heroine wo Tasukesugite Sekai ga Little Mokushiroku!? Novela Ligera en Español</title>
@@ -14195,6 +14230,24 @@ Ella es una belleza y rica. Sin embargo, Iori se siente desanimado por su promet
 
 Al despertar, me había reencarnado como Minato Riku, el protagonista de un galge. Enseguida me encuentro con las tres heroínas del juego, pero como cada una de ellas conserva los recuerdos de haber sido conquistada por Minato Riku, ¡empieza una comedia romántica llena de escenas propias de un campo de batalla amoroso.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1gKhh8K1EKz0H1RXJ-PkgKQ" type="text/html" title="Cafuné Translation"/>
+</entry>
+<entry>
+<title>When It Rains, It Pours Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-when-it-rains-it-pours-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-when-it-rains-it-pours-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/When-It-Rains-It-Pours-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/When-It-Rains-It-Pours-Portada.webp"/>
+<author><name>Michi Ichiho</name></author>
+<category term="Drama" label="Drama"/>
+<category term="Romance" label="Romance"/>
+<category term="Yaoi" label="Yaoi"/>
+<content type="text">Dos desconocidos encuentran refugio el uno en el otro cuando un intercambio anónimo despierta una amistad. Pero ¿puede convertirse en algo más? Una light novel Boys’ Love que demuestra que toda tormenta conduce a días más brillantes.
+
+Hagiwara Kazuaki, que vive la vida “normal” de un trabajador, está preocupado por la distancia que crece entre él y su novia, con quien convive. Mientras tanto, su compañero de trabajo, Nakarai Sei, suspira en silencio por su compañero de piso y amigo de la infancia. Un día, un correo enviado por error provoca un intercambio anónimo entre Hagiwara y Nakarai, que da lugar a una amistad extraña pero reconfortante, construida sobre frustraciones y ansiedades compartidas.
+
+Al menos al principio. El secreto compartido de Hagiwara y Nakarai pronto florece en algo más: una pasión que amenaza con consumirlos a ambos. Si sus turbulentos sentimientos corren en busca de una salida, ¿la encontrarán el uno en el otro? ¿Y hará estallar sus vidas?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/19UphPWXvdQesS0003vDi8w" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>When my Wife Cheated on me, I Went Back to College! Novela Ligera en Español</title>

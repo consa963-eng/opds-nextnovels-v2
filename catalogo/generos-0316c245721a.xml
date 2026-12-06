@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Misterio</id>
 <title>Misterio</title>
-<updated>2026-11-22T00:00:00Z</updated>
+<updated>2026-12-06T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-0316c245721a.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -3172,6 +3172,21 @@ Este volumen recoge los episodios Aria en un cielo sin estrellas, donde se cuent
 
 Una historia sobre un mundo en el que todos los muertos se convierten en "Libros" y se alojan en una Biblioteca. Al chico llamado Colio Tonies le han quitado sus recuerdos y le han trasplantado una bomba en el pecho. El propósito de su vida es matar al Bibliotecario Armado más fuerte del mundo, Hamyuts Meseta. Pero, un día llega a sus manos el "Libro" de una hermosa princesa y se enamora a primera vista. Además, ese amor hará que Colio se vea envuelto en una batalla a gran escala...</content>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1X-ppAXJ4KQJHPrIn7r6JpQ" type="text/html" title="Akat Novels"/>
+</entry>
+<entry>
+<title>The Accessory Shop of the Lost and Stray Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-accessory-shop-of-the-lost-and-stray-novela-ligera-en-espanol/</id>
+<updated>2026-12-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-accessory-shop-of-the-lost-and-stray-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Accessory-Shop-of-the-Lost-and-Stray-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/11/The-Accessory-Shop-of-the-Lost-and-Stray-Portada.webp"/>
+<author><name>高里椎奈</name></author>
+<category term="Misterio" label="Misterio"/>
+<category term="Supernatural" label="Supernatural"/>
+<content type="text">La puerta que abrió el chico, por alguna razón, daba a una tienda de accesorios. Ante él, que no recordaba el camino por el que había venido, apareció el dueño de la tienda: un hombre insensible, huraño y, para colmo, con cero habilidades para la vida cotidiana. ¡¿Y a su lado, un lobo que habla?! Los clientes que llegan también son todos bastante excéntricos. Incluso si le preguntas al dueño dónde está ubicada la tienda, solo obtienes respuestas vagas y evasivas. «Niño perdido, voy a adivinar de dónde vienes». ...En medio de toda esta irracionalidad, ¡ha comenzado un extraño juego!
+
+Nota: Debido a la naturaleza de la obra y su presentación, la versión digital ha sido maquetada en formato de texto vertical. Además, algunas páginas han sido modificadas.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Nn8hybqPG8zXLi4TAsWV0w" type="text/html" title="Next Novels (MTL)"/>
 </entry>
 <entry>
 <title>The Apothecary Diaries Novela Ligera en Español</title>
