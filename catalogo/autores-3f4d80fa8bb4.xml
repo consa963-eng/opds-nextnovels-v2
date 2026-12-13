@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Yashu</id>
+<title>Yashu</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-3f4d80fa8bb4.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Aristocrat’s Otherworldly Adventure Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-aristocrats-otherworldly-adventure-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-aristocrats-otherworldly-adventure-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Aristocrats-Otherworldly-Adventure-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Aristocrats-Otherworldly-Adventure-Portada.webp"/>
+<author><name>Yashu</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">Kazuya Shiina, quien falleció tras proteger de un atacante callejero a la hermana menor de su amiga de la infancia, reencarnó en un mundo de espadas y magia como el tercer hijo de una familia noble llamado Cain von Silford. Cain siente que su corazón late emocionado ante aquel mundo de fantasía con el que siempre había soñado.
+
+En este mundo existe la costumbre de recibir el bautismo al cumplir los cinco años para obtener las bendiciones de los dioses, por lo que el mismo día de su quinto cumpleaños, Cain también se somete al ritual. Sin embargo, lo que allí le fue otorgado fueron unas bendiciones divinas excesivamente colosales y un estado que ya podía calificarse como completamente fuera de toda norma. Aunque Cain se esforzaba por ocultar su verdadero poder……
+
+¡Comienza una fantasía clásica de otro mundo donde un muchacho algo torpe que aspira a ser aventurero irá creciendo mientras es arrastrado de un lado a otro por unos dioses que no conocen la moderación, las altas esferas del reino y las mujeres que lo rodean!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1_ss83v2ZoJEya9kMk9av_A" type="text/html" title="SliperNovels"/>
+</entry>
+</feed>

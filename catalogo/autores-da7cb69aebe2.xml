@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Nishikigi kaede</id>
+<title>Nishikigi kaede</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-da7cb69aebe2.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Reincarnation in the Game World “Dankatsu” Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-reincarnation-in-the-game-world-dankatsu-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-reincarnation-in-the-game-world-dankatsu-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Reincarnation-in-the-Game-World-Dankatsu-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Reincarnation-in-the-Game-World-Dankatsu-Portada.webp"/>
+<author><name>Nishikigi kaede</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Shounen" label="Shounen"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">¡La increíble cifra de 1021 clases jugables y más de 400 finales! Cuanto más a fondo juegas, más poderes y objetos puedes descubrir. Así es 〈DANKATSU〉, un juegazo legendario.
+
+Un gamer que usa el nombre de Zephyrus reencarna como el protagonista de ese juego——. Loco de alegría, ingresa en la Academia del Laberinto, el escenario principal, y enseguida obtiene 【Héroe】, la clásica clase más poderosa. Pero——¡¿aquí consideran que 【Guerrero Musculoso】, una clase de broma, es una excelente opción?! ¡¿Y todavía quedan mazmorras avanzadas por conquistar?!
+
+Por lo visto, este mundo…… ¡sigue prácticamente inexplorado! ¡Eso significa que puede disfrutar al máximo de este mundo（〈DANKATSU〉）【desde el principio】!
+
+「¡Les voy a enseñar lo que es una clase de verdad poderosa!」
+
+Zephyrus reúne a sus compañeros y ayuda a su tímida amiga de la infancia a convertirse en 【Alquimista】 y a una princesa caprichosa a conseguir 【Santa】.
+
+¡Clases poderosas, tesoros increíbles y mazmorras por conquistar! ¡Que empiece la aventura!
+
+¡Incluye cinco historias extra inéditas y un adelanto del primer capítulo de la adaptación al manga!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1nuRmrPKf2UxONpMwRkXkjQ" type="text/html" title="SliperNovels"/>
+</entry>
+</feed>

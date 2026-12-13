@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Leonard D</id>
+<title>Leonard D</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-06804a8f0bd2.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Witch of Ruin, My Fiancée Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-witch-of-ruin-my-fiancee-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-witch-of-ruin-my-fiancee-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Witch-of-Ruin-my-Fiancee-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Witch-of-Ruin-my-Fiancee-Portada.webp"/>
+<author><name>Leonard D</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Terminé deseando proteger a la chica que algún día provocaría la destrucción del mundo...
+
+Mars, el héroe, derrotó a la Bruja de la Aniquilación Infernal, quien había destruido tres países y asesinado a varios millones de personas.
+
+Sin embargo, las vidas perdidas no podían recuperarse.
+
+Para salvar aquel mundo devastado, Mars regresa diez años al pasado gracias a la Autoridad del “Milagro” de la santa.
+
+Su objetivo es acabar con Nova, la bruja, antes de que despierte.
+
+Pero, tras perseguir obstinadamente a la joven, ¡¿cómo es que termina hablando de comprometerse con ella...?!
+
+—Si me miras tan fijamente... me da vergüenza.
+
+La archienemiga que apareció ante él resultó ser una joven delicada y adorable que soportaba con entereza las adversidades de su entorno.
+
+“Si esa inocencia fuera auténtica... ¿sería capaz de matarla?”
+
+—¡A partir de ahora, estarás bajo mi vigilancia! ¡Deberás acompañarme en todo momento!
+
+Aunque se debate entre sus dudas, Mars se siente cada vez más atraído por Nova.
+
+¿Qué destino les deparará este segundo encuentro...?!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1DQfdSIxdds39IfY2XvAARA" type="text/html" title="OX-MR Traducciones"/>
+</entry>
+</feed>

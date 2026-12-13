@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Psicológico</id>
 <title>Psicológico</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-584b0174faca.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -290,6 +290,29 @@ Todo está permitido para sobrevivir. Empieza el juego. Empieza BATTLE ROYALE.
 
 Una obra clásica de terror japonés en la que se basó la popular película homónima. La historia es un reflejo, a la vez que una crítica, de la sociedad japonesa, tremendamente competitiva e individualista.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://terabox.com/s/1EZW8Q5H24GmPjDf3JEegrg" type="text/html" title="Booket"/>
+</entry>
+<entry>
+<title>Black Bullet The New World Order Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-black-bullet-the-new-world-order-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-black-bullet-the-new-world-order-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Black-Bullet-The-New-World-Order-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Black-Bullet-The-New-World-Order-Portada.webp"/>
+<author><name>Kanzaki Shiden</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Ciencia ficción" label="Ciencia ficción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Histórico" label="Histórico"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Tragedia" label="Tragedia"/>
+<content type="text">La humanidad sobrevive tras los muros.
+
+Tras la aparición del virus Gastrea, que transformó a gran parte de la humanidad en monstruos, los sobrevivientes se refugian tras los Monolitos, barreras que mantienen a raya a las criaturas. Satomi Rentarou, un joven Promotor de una empresa de seguridad privada, forma equipo con Aihara Enju, una de las llamadas "Niñas Malditas" portadoras del virus. Juntos deberán enfrentarse a la amenaza de los Gastrea y a las tensiones de un mundo donde la discriminación y la desesperanza son parte del día a día.
+
+¡La esperada serie de acción heroica ambientada en un futuro cercano regresa después de 12 años, completamente renovada!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/17NwF-t1xKeyfb2EYnyQAIg" type="text/html" title="Kyūden Translation"/>
 </entry>
 <entry>
 <title>Blue Lock: Tatakai no Mae, Bokura wa Novela Ligera en Español</title>
@@ -2026,6 +2049,24 @@ Subaru entonces despierta en el lugar al que fue convocado y se da cuenta de la 
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1R0WAi1_UtZWdMtjicojwIg" type="text/html" title="Aria's Archive"/>
 </entry>
 <entry>
+<title>Rise of the Lowborn Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-rise-of-the-lowborn-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-rise-of-the-lowborn-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Lowborn-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Lowborn-Portada.webp"/>
+<author><name>Kosaka Hanane</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Maduro" label="Maduro"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Seinen" label="Seinen"/>
+<content type="text">Hazen Heim es un oficial militar imperial recién nombrado que tuvo la mala suerte de nacer sin cuna de oro. Eso significa que, en lugar de conseguir un cómodo puesto por nepotismo, lo envían al frente para lidiar con lo peor de lo peor. Le esperan supervisores canallas que se llevan siempre el mérito, líderes de baja calaña que adoran abusar de su poder y torpes miembros de la cúpula que jamás han tenido que tomar una decisión difícil en su vida. Por suerte, ¡Hazen acumuló décadas de conocimiento y experiencia en su vida pasada como un mago legendario! Ahora es su turno de poner a los tiranos en su sitio, y van a aprender que cuando ellos juegan sucio, él juega aún más sucio…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1X1zzH9Pkq63SrS0rkTigJw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
 <title>Rokka no Yuusha Novela Ligera en Español</title>
 <id>https://nextnovels.com/rokka-no-yuusha-novela-ligera-en-espanol/</id>
 <updated>2026-10-21T00:00:00Z</updated>
@@ -2661,6 +2702,44 @@ El hilo rojo del destino se enreda de forma cada vez más compleja y poco a poco
 
 Todas son buenas chicas, todas son lindas, todas son amables y las quiero muchísimo. Son demasiado para alguien como yo, que no es más que un d3sgr4ci4do... Así que, por favor, rompan conmigo cuanto antes.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/102zXHJGyFKdZRyl2S7tw9Q" type="text/html" title="Tamashi's Project"/>
+</entry>
+<entry>
+<title>The Forgotten Curse Knight Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-forgotten-curse-knight-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-forgotten-curse-knight-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Forgotten-Curse-Knight-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Forgotten-Curse-Knight-Portada.webp"/>
+<author><name>Matsuri Isora</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Histórico" label="Histórico"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Tragedia" label="Tragedia"/>
+<content type="text">¡La nueva obra de Matsuri Isora, autora de “Silent Witch: Los secretos de la bruja del silencio”
+
+¡¿Su poder oculto es la maldición más poderosa?!
+
+¡Una trepidante fantasía de caballeros en la que un muchacho de espíritu inquebrantable asciende hasta convertirse en héroe!
+
+Las Termea, invasoras que cruzan el Océano del Olvido y atacan a los humanos.
+
+Los caballeros continúan luchando contra esta incesante amenaza.
+
+Inspirado por aquellos caballeros, un muchacho llamado Theo jura convertirse en héroe.
+
+Propenso a ser olvidado por los demás, se esfuerza entrenando junto a su hermano mayor, un genio de la espada, con el objetivo de convertirse en un caballero reconocido por todos.
+
+Sin embargo, una gigantesca Termea irrumpe, amenazando su tranquila vida cotidiana.
+
+¡¡En el instante en que Theo se enfrenta a la Termea y se ve acorralado, el poder que dormía en su interior despierta!!
+
+A la sombra de las hazañas de los Caballeros Sagrados, que han recibido la protección divina de los ángeles, los malditos Caballeros Grises luchan utilizando sus propias maldiciones como armas.
+
+—Sé un caballero.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ddKsRVcIYMHJM7evHK0Bfg" type="text/html" title="OX-MR Traducciones"/>
 </entry>
 <entry>
 <title>The Garden of the Hidden Pheasant Novela Ligera en Español</title>

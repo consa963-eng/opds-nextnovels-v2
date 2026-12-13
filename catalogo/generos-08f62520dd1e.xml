@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Yuri</id>
 <title>Yuri</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-08f62520dd1e.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -1022,6 +1022,25 @@ Lo que nadie podía haber previsto es que este extraño encuentro terminaría ca
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Y0v10mvTWS6RHDiEyA-Myw" type="text/html" title="Platinum Lily"/>
 </entry>
 <entry>
+<title>The Executioner and Her Way of Life Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-executioner-and-her-way-of-life-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-executioner-and-her-way-of-life-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2023/11/Shokei-Shoujo-no-Virgin-Road-Portada.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2023/11/Shokei-Shoujo-no-Virgin-Road-Portada.jpg"/>
+<author><name>Satou Mato</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">Los Errantes son ovejas pérdidas que llegan aquí desde una tierra lejana conocida como “Japón”. Pocos saben cómo o por qué abandonan sus hogares. Lo único cierto es que traen el desastre y la calamidad. El deber de exterminarlos sin remordimientos recae en las Verdugos. El día que la joven Verdugo Menou conoció a la Errante Akari, pensó que sería un trabajo de lo más… ¡hasta que se dió de cuenta que es imposible matar a esta chica! ¡Y cuando Menou comienza a buscar una forma de burlar a su inmortalidad, resulta que Akari fantasea con la idea de morir en sus brazos!
+
+Así inicia un viaje que cambiará la vida de Menou (nuevamente) y cuyo final decidirá el destino de un mundo devastado…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/17zMpbNAd_JUqoO24C6PfNg" type="text/html" title="Onigiri Novels"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Z_do6VinTO3sc3-CKiLvzg" type="text/html" title="Hitoribocchi Translation"/>
+</entry>
+<entry>
 <title>The Funeral Flame Blade and the Immortal Witch Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-the-funeral-flame-blade-and-the-immortal-witch-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -1051,6 +1070,32 @@ Aunque desconcertada, Kaoru termina quedándose con ella. A la mañana siguiente
 
 El primer desafío para la “Bruja” y la “Cazadora de Brujas” es una serie de misteriosas desapariciones que ocurren en la colosal y multi-nivelada estructura “Gaikakurō” en la Ciudad Q.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1eVDpShBJ-g78FC37vMk1Ww" type="text/html" title="World Project"/>
+</entry>
+<entry>
+<title>The Girl Behind Me Is Way Too Much of a Higher Being Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-girl-behind-me-is-way-too-much-of-a-higher-being-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-girl-behind-me-is-way-too-much-of-a-higher-being-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Girl-Behind-Me-Is-Way-Too-Much-of-a-Higher-Being-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Girl-Behind-Me-Is-Way-Too-Much-of-a-Higher-Being-Portada.webp"/>
+<author><name>Fuwa Fuwaru</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Ciencia ficción" label="Ciencia ficción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Suspenso" label="Suspenso"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">“No voy a matarte, solo a dejarte vacío, ¿sabes?”
+
+Un hombre renació de la peor manera posible: como sacrificio ofrecido al monstruo de una aldea donde arraigan viejas costumbres.
+
+Cuando, a los 3 años, recibe el nombre de Ei, se hace amigo de una niña llamada Sora. Pero ella, a quien solo Ei puede ver, ¡es en realidad la anomalía que encarna esas mismas costumbres, “Sorayodo no Ōhito”!
+
+El día del festival en que debía cumplir su papel de sacrificio, Ei abandona la aldea llevado por Sora, que ha vuelto a aparecer.
+
+Sin saber que lo arrastrarán a una guerra oculta en torno a lo anómalo——.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1FYP8uiLcMyJalX1bPrp1kA" type="text/html" title="Kyūden Translation"/>
 </entry>
 <entry>
 <title>The Hero-Killing Bride Novela Ligera en Español</title>

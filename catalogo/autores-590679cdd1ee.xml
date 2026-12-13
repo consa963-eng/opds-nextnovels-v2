@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Kamaseinuesu</id>
+<title>Kamaseinuesu</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-590679cdd1ee.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Demon King Seems to Have Infiltrated the Hero’s Party Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-demon-king-seems-to-have-infiltrated-the-heros-party-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-demon-king-seems-to-have-infiltrated-the-heros-party-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Demon-King-Seems-to-Have-Infiltrated-the-Heros-Party-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Demon-King-Seems-to-Have-Infiltrated-the-Heros-Party-Portada.webp"/>
+<author><name>Kamaseinuesu</name></author>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Misterio" label="Misterio"/>
+<content type="text">Kyle fue reencarnado en un mundo fantástico como miembro del grupo del héroe. A lo largo de su viaje, ha forjado lazos inquebrantables con sus compañeros: Noelle, la suma sacerdotisa; Dal, el ladrón; Tiger, el guerrero; Sasha, la maga; y Eclair, el héroe. Su expedición parece ir bien, cuando de repente aparece una diosa para revelarle a Kyle un secreto devastador: uno de sus queridos amigos es en realidad el Rey Demonio disfrazado. ¿Podrá descubrir la identidad de su mayor enemigo antes de que sea demasiado tarde?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1oeuw184bovFa6S-2QMmcng" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+</feed>

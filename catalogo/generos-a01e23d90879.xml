@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Maduro</id>
 <title>Maduro</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-a01e23d90879.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -2813,6 +2813,24 @@ Y por si fuera poco...
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1-5B0WmirR7s5SiyU9WxtDw" type="text/html" title="Tamashi's Project"/>
 </entry>
 <entry>
+<title>Rise of the Lowborn Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-rise-of-the-lowborn-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-rise-of-the-lowborn-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Lowborn-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Lowborn-Portada.webp"/>
+<author><name>Kosaka Hanane</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Maduro" label="Maduro"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Seinen" label="Seinen"/>
+<content type="text">Hazen Heim es un oficial militar imperial recién nombrado que tuvo la mala suerte de nacer sin cuna de oro. Eso significa que, en lugar de conseguir un cómodo puesto por nepotismo, lo envían al frente para lidiar con lo peor de lo peor. Le esperan supervisores canallas que se llevan siempre el mérito, líderes de baja calaña que adoran abusar de su poder y torpes miembros de la cúpula que jamás han tenido que tomar una decisión difícil en su vida. Por suerte, ¡Hazen acumuló décadas de conocimiento y experiencia en su vida pasada como un mago legendario! Ahora es su turno de poner a los tiranos en su sitio, y van a aprender que cuando ellos juegan sucio, él juega aún más sucio…</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1X1zzH9Pkq63SrS0rkTigJw" type="text/html" title="Next Novels (MTL)"/>
+</entry>
+<entry>
 <title>ROLL OVER AND DIE Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-roll-over-and-die-novela-ligera-en-espanol/</id>
 <updated>2026-10-20T00:00:00Z</updated>
@@ -3277,6 +3295,29 @@ Tres vidas se enredan en hilos de carne y se sumergen en un mundo de sangre y hu
 
 El destino no lo deciden los mortales. Lo deciden la Noche y el Viento. Lo decide Tezcatlipoca.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://terabox.com/s/1moKlTJD0kRg7Urjo32gOCg" type="text/html" title="Gladheim Translations"/>
+</entry>
+<entry>
+<title>That Is Needed for a Villainous Aristocrat Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-that-is-needed-for-a-villainous-aristocrat-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-that-is-needed-for-a-villainous-aristocrat-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/That-Is-Needed-for-a-Villainous-Aristocrat-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/That-Is-Needed-for-a-Villainous-Aristocrat-Portada.webp"/>
+<author><name>Masacorin</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Maduro" label="Maduro"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">Este hombre recorre la senda de la supremacía.
+
+「Así es, soy un villano. El peor de todo este país」
+
+Al recobrar el sentido, un joven descubre que ha renacido como Absolute Ark, el "marqués villano" y jefe final de la popular novela de fantasía 『Crónicas del reino de Rainana』. Aunque al principio se alegra de haber reencarnado en su obra favorita, decide cambiar el destino en el que tarde o temprano será derrotado por el héroe.
+
+¡Conviértete en el 「mal」 más poderoso y destroza el guion ya escrito! ¡Llega una fantasía de antihéroe oscuro imperdible para los amantes de los 「villanos」!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1bIuiS2kraLe614ddB1aHFQ" type="text/html" title="SliperNovels"/>
 </entry>
 <entry>
 <title>That Person Novela Ligera en Español</title>

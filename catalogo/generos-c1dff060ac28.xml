@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Suspenso</id>
 <title>Suspenso</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-c1dff060ac28.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -150,6 +150,32 @@ Usando como arma su mente afilada y despiadada.</content>
 <category term="Thriller" label="Thriller"/>
 <content type="text">Al amparo de la oscuridad, Dina Ferletti, la joven y rubia reina de la malvada familia Ferletti, fue arrojada a un canal cercano y dada por muerta. Al día siguiente, una pelirroja con ‘amnesia’ apareció en la orilla de un pueblo costero rural. Durante la última década, Dina ha vivido la idílica vida de una novicia, pero sus bendiciones parecen acabarse cuando Teodoro, un miembro de la familia, irrumpe en la capilla. Ha llegado con la orden de llevar a casa a la hermana menor del don, pero las verdaderas intenciones de Teo son llevar a los Ferletti ante la justicia. Como resultado, Dina se ve obligada a ayudarlo haciéndose pasar por... ¡¿ella misma?! Y si la descubren, su muerte no será fingida esta vez. ¡Así que, Dios, por favor, que esta mentira perdure!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1Uq3SKIA1qYopAqcs-WN5BA" type="text/html" title="Akira Light Novels"/>
+</entry>
+<entry>
+<title>The Girl Behind Me Is Way Too Much of a Higher Being Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-girl-behind-me-is-way-too-much-of-a-higher-being-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-girl-behind-me-is-way-too-much-of-a-higher-being-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Girl-Behind-Me-Is-Way-Too-Much-of-a-Higher-Being-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Girl-Behind-Me-Is-Way-Too-Much-of-a-Higher-Being-Portada.webp"/>
+<author><name>Fuwa Fuwaru</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Ciencia ficción" label="Ciencia ficción"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Suspenso" label="Suspenso"/>
+<category term="Yuri" label="Yuri"/>
+<content type="text">“No voy a matarte, solo a dejarte vacío, ¿sabes?”
+
+Un hombre renació de la peor manera posible: como sacrificio ofrecido al monstruo de una aldea donde arraigan viejas costumbres.
+
+Cuando, a los 3 años, recibe el nombre de Ei, se hace amigo de una niña llamada Sora. Pero ella, a quien solo Ei puede ver, ¡es en realidad la anomalía que encarna esas mismas costumbres, “Sorayodo no Ōhito”!
+
+El día del festival en que debía cumplir su papel de sacrificio, Ei abandona la aldea llevado por Sora, que ha vuelto a aparecer.
+
+Sin saber que lo arrastrarán a una guerra oculta en torno a lo anómalo——.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1FYP8uiLcMyJalX1bPrp1kA" type="text/html" title="Kyūden Translation"/>
 </entry>
 <entry>
 <title>What Remains After the Goodbye Novela Ligera en Español</title>

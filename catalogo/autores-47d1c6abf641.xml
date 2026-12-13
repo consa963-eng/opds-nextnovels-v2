@@ -2,10 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:autores:Hinami Yuui</id>
 <title>Hinami Yuui</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-47d1c6abf641.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>A Guy Who Thinks He’s a Villain in a World Where Gender Ratios Are Broken Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-a-guy-who-thinks-hes-a-villain-in-a-world-where-gender-ratios-are-broken-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-a-guy-who-thinks-hes-a-villain-in-a-world-where-gender-ratios-are-broken-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/A-Guy-Who-Thinks-Hes-a-Villain-in-a-World-Where-Gender-Ratios-Are-Broken-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/A-Guy-Who-Thinks-Hes-a-Villain-in-a-World-Where-Gender-Ratios-Are-Broken-Portada.webp"/>
+<author><name>Hinami Yuui</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">¡¡Un harén en un mundo de castidad invertida!!
+
+¡Una comedia romántica donde todos se enamoran de un protagonista lleno de malentendidos!
+
+Un antiguo estudiante de preparatoria despierta convertido en Reito Hazumi, el hijo de una familia multimillonaria.
+
+Al ver la actitud temerosa de las sirvientas, ¡cae en el enorme malentendido de creer que reencarnó en un villano odiado por todos!
+
+Sin embargo, este lugar es en realidad un "mundo de castidad invertida" donde los hombres son sumamente valiosos.
+
+Para evitar a toda costa las banderas de perdición, él se esfuerza desesperadamente por entrenar su cuerpo limpiando los pisos con un trapo y por tratar a todas las mujeres con sinceridad y caballerosidad, pero sus acciones terminan siendo malinterpretadas.
+
+¡Conquistando de lleno el corazón de todas las chicas a su alrededor —empezando por Kyoko, su fría sirvienta personal—, su nivel de afecto se dispara por las nubes!
+
+¡Da comienzo esta comedia romántica de castidad invertida donde las heroínas acorralan al protagonista mientras él sigue atrapado en sus propios malentendidos!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/11Uu-df2ddtQ_IYmCkYVHyA" type="text/html" title="SliperNovels"/>
+</entry>
 <entry>
 <title>I Thought I’d Be Popular in a World Where Chastity is Reversed Novela Ligera en Español</title>
 <id>https://nextnovels.com/descargar-i-thought-id-be-popular-in-a-world-where-chastity-is-reversed-novela-ligera-en-espanol/</id>

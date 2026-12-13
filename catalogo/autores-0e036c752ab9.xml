@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Sausau no Sausau</id>
+<title>Sausau no Sausau</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-0e036c752ab9.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>I Was Reincarnated as the Father of a Villainess Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-i-was-reincarnated-as-the-father-of-a-villainess-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-i-was-reincarnated-as-the-father-of-a-villainess-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/I-was-reincarnated-as-the-father-of-a-villainess-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/I-was-reincarnated-as-the-father-of-a-villainess-Portada.webp"/>
+<author><name>Sausau no Sausau</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Recuentos de la vida" label="Recuentos de la vida"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Cuando me di cuenta, me había convertido en Karis Fall, un noble de otro mundo. Aunque Karis era sobresaliente tanto en las letras como en las artes marciales, al parecer descuidaba por completo a su familia y las relaciones dentro de la casa Fall estaban totalmente congeladas. ¡Sin embargo, Sasha, la esposa de Karis, es una belleza, y su hija Laurier es una niña de una hermosura sin igual! Y entonces lo recuerdo: ¡en el mundo que parece haber sido mi vida anterior, Laurier era la villana de un juego otome! Si las cosas siguen así de frías entre nosotros, iremos directo hacia un final trágico. ¡Jamás dejaré que Laurier... que mi adorable hija sufra un destino así! ¡Para proteger las sonrisas de mi amada esposa y mi amada hija, comienza ahora la batalla de un padre decidido a evitar la ruina!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1HDL6Ba4Y5OqdfW_baVrnGQ" type="text/html" title="SliperNovels"/>
+</entry>
+</feed>

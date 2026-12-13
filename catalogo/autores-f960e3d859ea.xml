@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Matsuri Isora</id>
+<title>Matsuri Isora</title>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-f960e3d859ea.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Forgotten Curse Knight Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-forgotten-curse-knight-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-forgotten-curse-knight-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Forgotten-Curse-Knight-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Forgotten-Curse-Knight-Portada.webp"/>
+<author><name>Matsuri Isora</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Histórico" label="Histórico"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Tragedia" label="Tragedia"/>
+<content type="text">¡La nueva obra de Matsuri Isora, autora de “Silent Witch: Los secretos de la bruja del silencio”
+
+¡¿Su poder oculto es la maldición más poderosa?!
+
+¡Una trepidante fantasía de caballeros en la que un muchacho de espíritu inquebrantable asciende hasta convertirse en héroe!
+
+Las Termea, invasoras que cruzan el Océano del Olvido y atacan a los humanos.
+
+Los caballeros continúan luchando contra esta incesante amenaza.
+
+Inspirado por aquellos caballeros, un muchacho llamado Theo jura convertirse en héroe.
+
+Propenso a ser olvidado por los demás, se esfuerza entrenando junto a su hermano mayor, un genio de la espada, con el objetivo de convertirse en un caballero reconocido por todos.
+
+Sin embargo, una gigantesca Termea irrumpe, amenazando su tranquila vida cotidiana.
+
+¡¡En el instante en que Theo se enfrenta a la Termea y se ve acorralado, el poder que dormía en su interior despierta!!
+
+A la sombra de las hazañas de los Caballeros Sagrados, que han recibido la protección divina de los ángeles, los malditos Caballeros Grises luchan utilizando sus propias maldiciones como armas.
+
+—Sé un caballero.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ddKsRVcIYMHJM7evHK0Bfg" type="text/html" title="OX-MR Traducciones"/>
+</entry>
+</feed>

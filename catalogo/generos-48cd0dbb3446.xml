@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Adulto</id>
 <title>Adulto</title>
-<updated>2026-12-06T00:00:00Z</updated>
+<updated>2026-12-13T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-48cd0dbb3446.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -1204,6 +1204,24 @@ El joven Hercule ha sido criado como heredero del Imperio de Lemuria, un imperio
 <category term="Seinen" label="Seinen"/>
 <content type="text">Trata de un estudiante universitario, su amiga de la infancia y la madre de su amiga de la infancia, que es dueña de un salón de belleza y decide «agradecerle» por haber sido siempre tutor de su hija. Como probablemente se pueden imaginar, esta es una historia de oy*kodon.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/15tZIN_FEln-2SL9TILWsDg" type="text/html" title="Domen Translations"/>
+</entry>
+<entry>
+<title>Honey Trap! Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-honey-trap-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-honey-trap-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Honey-Trap-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Honey-Trap-Portada.webp"/>
+<author><name>Keteru</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Adulto" label="Adulto"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<content type="text">El héroe Yuri, convocado a un mundo diferente, derrotó al dios malvado junto a sus compañeros y pensó que la historia terminaría con un final feliz y que volvería a su mundo original… pero resultó ser el patrón de quedarse en el lugar sin poder regresar. Yuri, que ahora vive en el mundo diferente, se lamenta de estar desempleado, pero en secreto se estaba llevando a cabo una estrategia para retener al héroe que salva el mundo en su propio país: las hermosas chicas comenzaron a moverse en la sombra bajo el mando de la princesa Lunaria. Rodeado de nobles bellezas como la princesa, criadas, damas de la alta sociedad y santas, el héroe pasa otro día lleno de deseos mundanos.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1kv2WBGJEahC0vJJrdh8czQ" type="text/html" title="Defous123"/>
 </entry>
 <entry>
 <title>Huh, Transfer Failed?!… or Success? Novela Ligera en Español</title>
@@ -2475,6 +2493,28 @@ Y por si fuera poco...
 
 ¡Comienza una vida ideal de harem con amor concentrado!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1-5B0WmirR7s5SiyU9WxtDw" type="text/html" title="Tamashi's Project"/>
+</entry>
+<entry>
+<title>Rise of the Outlaw Tamer and His S-Rank Cat Girl Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-rise-of-the-outlaw-tamer-and-his-s-rank-cat-girl-novela-ligera-en-espanol/</id>
+<updated>2026-12-13T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-rise-of-the-outlaw-tamer-and-his-s-rank-cat-girl-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Outlaw-Tamer-and-His-S-Rank-Cat-Girl-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Rise-of-the-Outlaw-Tamer-and-His-S-Rank-Cat-Girl-Portada.webp"/>
+<author><name>Sky Farm</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Adulto" label="Adulto"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Comedia" label="Comedia"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Lint, quien es considerado un «domador» de baja categoría, llegó a la capital real junto con su compañero bestia demoníaca Kyuruke con la intención de destacarse.
+
+Lo que le esperaba a Lint al dirigirse rápidamente hacia el gremio de aventureros fue un encuentro con Bilena, una aventurera de rango S.
+
+A pesar de ser su primer encuentro, ¿cómo responderá Lint al ofrecimiento de Bilena de formar equipo juntos?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/14wLHVqDtK5A9PkhDGY1McQ" type="text/html" title="Defous123"/>
 </entry>
 <entry>
 <title>Saenai Boku ga Kimi no Heya de Shiteiru Koto wo Kurasumeito ha Dare mo Shiranai Novela Ligera en Español</title>
