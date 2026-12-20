@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Psicológico</id>
 <title>Psicológico</title>
-<updated>2026-12-13T00:00:00Z</updated>
+<updated>2026-12-20T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-584b0174faca.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -1696,6 +1696,34 @@ El inicio de Monogatari, una colección de historias que, poco a poco, se van en
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1Dk-RvoD1vunyKOm8o6Kwkg" type="text/html" title="Gladheim Translations"/>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1TkQCP-ERz9mtYpLxI5oBwg" type="text/html" title="Shinsengumi Translations"/>
 <link rel="http://opds-spec.org/acquisition" href="https://teraboxapp.com/s/1DJm2XddKHbMuQ35mPHn2sA" type="text/html" title="Eón Translations"/>
+</entry>
+<entry>
+<title>Monogatari Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-monogatari-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-monogatari-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2021/12/bake-01-e1641220469259.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2021/12/bake-01-e1641220469259.jpg"/>
+<author><name>Nisio Isin</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Harem" label="Harem"/>
+<category term="Misterio" label="Misterio"/>
+<category term="Psicológico" label="Psicológico"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">La franquicia inicia con Bakemonogatari ("Historia de monstruos"), con algo sencillo: Koyomi Araragi un simple estudiante de secundaria que ha comenzado a tener varias experiencias con excentricidades, dioses y algunas criaturas del folklore japonés, que en sentido común no deberían existir.
+
+Una de sus primeras experiencias involucra a Hitagi Senjougahara, famosa por ser una belleza enfermiza. Al subir por unas escaleras la salva de casualidad mientras caía de un piso más alto. Gracias a eso, descubre que la chica posee una anormalidad, es extremadamente ligera. Cuando empiezan a charlar, Hitagi le confiesa que "un cangrejo" tomó posesión de su peso, ante esto decide llevarla ante Meme Oshino, un especialistas en excentricidades y monstruos.
+
+A partir de este momento, Koyomi se empezará a topar con varias personas que están siendo atormentadas por seres sobrenaturales.
+
+El inicio de Monogatari, una colección de historias que, poco a poco, se van entrelazando unas con otras, mostrando un exquisito desarrollo de personajes y maravillosas historias que coquetean con la fantasía, comedia, romance, misterio, drama e incluso erotismo.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1_M0bxOeYYltYXrbG3MnT8g" type="text/html" title="Ferindrad"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/13jqFIw9y0pg0Tu7QiA_XCA" type="text/html" title="Gladheim Translations"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1IJVoOMfPzM0T4Zbw0zK26A" type="text/html" title="Shinsengumi Translations"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1NZ0GMO2OiK3Y9KSJNBgj5w" type="text/html" title="Eón Translations"/>
 </entry>
 <entry>
 <title>Monster Tamer Novela Ligera en Español</title>

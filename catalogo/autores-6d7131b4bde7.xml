@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Tatsuo Hori</id>
+<title>Tatsuo Hori</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-6d7131b4bde7.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Wind Has Risen Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-wind-has-risen-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-wind-has-risen-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Wind-Has-Risen-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Wind-Has-Risen-Portada.webp"/>
+<author><name>Tatsuo Hori</name></author>
+<category term="Drama" label="Drama"/>
+<category term="Ficción" label="Ficción"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Obra clave, Se Levanta El Viento (1936-1937) es también la transposición de una experiencia vivida. El protagonista, un escritor, acompaña a su prometida a un sanatorio en los Alpes japoneses. Intenta plasmar en un relato la breve felicidad que conoce a su lado. Después de su muerte, regresa al pueblo de montaña donde la conoció y encuentra por fin la paz. Sobre este delgado argumento se construye un relato de gran densidad y de un arte muy depurado. Obra íntima dedicada a la prometida fallecida, esta meditación sobre la creación y la muerte, alimentada por Proust, Valéry —el título está tomado de un verso de "El cementerio marino"— y Rilke, es también un poema muy japonés del aliento.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1IjQHJHTO9YapmhvBEzM_uw" type="text/html" title="MangaProject"/>
+</entry>
+</feed>

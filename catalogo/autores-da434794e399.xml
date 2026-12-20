@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:autores:Kaedehara Kouta</id>
 <title>Kaedehara Kouta</title>
-<updated>2026-12-13T00:00:00Z</updated>
+<updated>2026-12-20T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-da434794e399.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -59,5 +59,22 @@ Siempre había sido simplemente una amiga con la que pasaba todos los días. Per
 
 ¡Los dos están enamorados, pero ninguno logra ser sincero! ¡Una dulce y desesperante comedia romántica sobre dos personas que esperan impacientes a que la otra dé el primer paso!</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1sqQzkHX7IjJ4HIWkryYOAw" type="text/html" title="OX-MR Traducciones, Saitou Translations, Underword Liella Novels"/>
+</entry>
+<entry>
+<title>The Villainous Young Master Joined the Knights to Avoid Ruin Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-villainous-young-master-joined-the-knights-to-avoid-ruin-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-villainous-young-master-joined-the-knights-to-avoid-ruin-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Villainous-Young-Master-Joined-the-Knights-to-Avoid-Ruin-and-the-Heroines-Came-to-Him-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Villainous-Young-Master-Joined-the-Knights-to-Avoid-Ruin-and-the-Heroines-Came-to-Him-Portada.webp"/>
+<author><name>Kaedehara Kouta</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Julith reencarna como el villano de un videojuego y sabe que su destino está lleno de finales desastrosos. Para evitarlos, decide abandonar la ruta prevista e ingresar en la Orden de Caballeros, lejos de la Academia y sus protagonistas.
+
+Pero su plan tiene un pequeño problema: cada vez que intenta salvar su propio pellejo, termina ayudando a alguna heroína… y haciendo que se interese por él. Entre combates, enredos románticos y un guion que se empeña en cambiar, este villano tendrá que descubrir si puede escapar de su destino sin convertirse en el héroe de la historia.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1avO_p-8EZnkdBQqAMUrazA" type="text/html" title="Kuro Light Novels"/>
 </entry>
 </feed>

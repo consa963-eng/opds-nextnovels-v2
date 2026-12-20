@@ -2,10 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:autores:Rakuzan</id>
 <title>Rakuzan</title>
-<updated>2026-12-13T00:00:00Z</updated>
+<updated>2026-12-20T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-b7c1d1215706.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>My Life Do-Over Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-my-life-do-over-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-my-life-do-over-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/My-Life-Do-Over-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/My-Life-Do-Over-Portada.webp"/>
+<author><name>Rakuzan</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Harem" label="Harem"/>
+<category term="Misterio" label="Misterio"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">El caso de las estudiantes decapitadas de la ciudad de Nishifuchū.
+
+En la mañana después de las vacaciones de verano, dos hermosas estudiantes de preparatoria —Noma Miyuki y Aoki Midori— fueron halladas en un estado espantoso, decapitadas.
+
+A pesar de la desesperada investigación de la policía, el caso se cerró sin resolverse.
+
+Veinte años después, Kizuki Tōgo, la última persona que las vio con vida antes del incidente, yacía moribundo por una enfermedad incurable, consumido por el arrepentimiento.
+
+Si tan solo pudiera volver atrás… Esta vez, las protegería.
+
+Al borde de la muerte, el desesperado deseo del hombre se hizo realidad: despertó como estudiante de primer año, arrojado al pasado.
+
+Esta vez, las salvaré. Pase lo que pase.
+
+Tōgo fue aprendiz de su tío, un maestro de las artes marciales, y se forjó hasta convertirse en el estudiante de preparatoria más fuerte que existe.
+
+Esta es la historia de un hombre que reescribirá ese día con sus puños.</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/15HXN-8tzT1Xn7bl0wxbjUA" type="text/html" title="GambaTrans"/>
+</entry>
 <entry>
 <title>Ore no Shoukanjuu, Shinderu Novela Ligera en Español</title>
 <id>https://nextnovels.com/ore-no-shoukanjuu-shinderu-novela-ligera-en-espanol/</id>

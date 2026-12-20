@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Ibarakino</id>
+<title>Ibarakino</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-3830c83d7e9b.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Strongest Mage Returns from Another World and Dominates in the Real World Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-strongest-mage-returns-from-another-world-and-dominates-in-the-real-world-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-strongest-mage-returns-from-another-world-and-dominates-in-the-real-world-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Strongest-Mage-Returns-from-Another-World-and-Dominates-in-the-Real-World-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Strongest-Mage-Returns-from-Another-World-and-Dominates-in-the-Real-World-Portada.webp"/>
+<author><name>Ibarakino</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Shounen" label="Shounen"/>
+<content type="text">El hechicero definitivo ha regresado de otro mundo... y, al parecer, ¿es el único que puede usar la magia en el Japón moderno...?
+
+“¡¿Cómo es posible que puedas usar magia?!”
+
+“Bueno, es porque soy un hechicero que regresó de otro mundo.”
+
+Tras haber derrotado al 【Rey Demonio】 en un reino alternativo, Kirigamine Yuji alcanzó la cima del poder como el hechicero más fuerte del mundo. Sin embargo, al regresar a su vida original en el Japón contemporáneo, lo que le aguarda no es una paz cotidiana, sino monstruosas aberraciones sorprendentemente similares a las bestias de otro mundo, así como las jóvenes que les hacen frente: las usuarias de las Espadas Demoníacas.
+
+Mientras estas chicas se ven obligadas a librar batallas desesperadas que consumen sus propias vidas, Yuji aniquila sin esfuerzo las amenazas con su abrumador poder como el único usuario de magia del mundo. Antes de que se dé cuenta, las usuarias de las Espadas Demoníacas comienzan a mirarlo con un afecto innegable...
+
+“Onii-chan, de verdad no tienes ni idea de lo absurdo que es lo que estás haciendo, ¿verdad?”
+
+¡Tras haber derrotado al Rey Demonio para alzarse como el más fuerte, este héroe y hechicero reina ahora de forma suprema en el mundo moderno! ¡Se alza el telón de una emocionante fantasía de isekai inverso!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1bVggYer1_KO1R6W8DXQ2Pg" type="text/html" title="Shadow Translations"/>
+</entry>
+</feed>

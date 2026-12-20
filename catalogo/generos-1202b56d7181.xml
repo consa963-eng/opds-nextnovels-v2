@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>nextnovels:generos:Gender Bender</id>
 <title>Gender Bender</title>
-<updated>2026-12-13T00:00:00Z</updated>
+<updated>2026-12-20T00:00:00Z</updated>
 <link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos-1202b56d7181.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
 <link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/generos.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
@@ -137,6 +137,32 @@ Sin embargo, a Sharon nada de eso le importa. ¡Con un poder de combate abrumado
 <content type="text">En un VRMMORPG de origen misterioso, Sakimori Kagami con su digno personaje, ostentaba el titulo de ser uno de los Nueve Sabios, lo que lo colocaba en el pináculo de los magos. Un día para no dejar que se desperdiciara su saldo del juego, compro el articulo más barato, el cual permitía modificar la apariencia del personaje, y se le ocurrió la idea de crear el personaje femenino ideal, debido a que ya había creado el masculino, al final de esto, una repentina somnolencia lo atacó, al despertar se encontraba en un mundo más realista que el del juego y se había transformado en una linda jovencita. Por lo que ahora tiene que adaptarse a este mundo con su nueva identidad y genero.</content>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1_UBp-V40WfKAMa4dxyzA4g" type="text/html" title="Ferindrad"/>
 <link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1ZnAqQiMP-MmTdJHplLDLJg" type="text/html" title="LNBytes"/>
+</entry>
+<entry>
+<title>King’s Proposal Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-kings-proposal-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-kings-proposal-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2023/08/Ou-sama-no-Proposal-Portada.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2023/08/Ou-sama-no-Proposal-Portada.jpg"/>
+<author><name>Tachibana Koushi</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Gender Bender" label="Gender Bender"/>
+<category term="Romance" label="Romance"/>
+<category term="Supernatural" label="Supernatural"/>
+<category term="Vida Escolar" label="Vida Escolar"/>
+<content type="text">Kuozaki Saika. La bruja que continuó salvando el mundo enfrentando eventos apocalípticos una vez cada 300 horas, y la directora de una academia a la que asisten los magos.
+
+"--- A ti, te confío este mundo---"
+
+Y -- la primera chica del amor, que pasó su cuerpo y poder a Kuga Mushiki y murió. Para no ser expuesto por nadie como Saika, el sirviente de Saika, Karasuma Kuroe, le indicó a Mushiki que asistiera a la academia, pero... hermano proviene de una hermana menor reunida.
+
+"Cállate. Tu brazo perderá el control. Más bien, tu boca lo hará, debería decir"
+
+Además, si es descuidado, para volver a ser un hombre, ¿¡es absolutamente necesario un beso de una mujer!?</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1XcPYoozK96wZe8FX_cEaQA" type="text/html" title="Kuro Light Novels"/>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/16Jx3GQVsngbSYKMEs9uyKw" type="text/html" title="La Maid Hibiki"/>
 </entry>
 <entry>
 <title>Kämpfer Novela Ligera en Español</title>

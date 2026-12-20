@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Ajigozen</id>
+<title>Ajigozen</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-3b22a6c2a5c2.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Royal Hostage Has Vanished Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-royal-hostage-has-vanished-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-royal-hostage-has-vanished-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Royal-Hostage-Has-Vanished-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Royal-Hostage-Has-Vanished-Portada.webp"/>
+<author><name>Ajigozen</name></author>
+<category term="Comedia" label="Comedia"/>
+<category term="Drama" label="Drama"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Tras la victoria de Brigandia sobre Sylvario, el caballero Ark McGuine recibe la misión de escoltar a la princesa Sonia, ofrecida en matrimonio como parte de las reparaciones de guerra. Sin embargo, ella desaparece antes de llegar. Al investigar, Ark descubre que la princesa sufría maltratos por parte de su propia familia y que probablemente murió durante el viaje. Desolado, regresa a su reino, donde encuentra a una joven llamada Nia, idéntica a Sonia</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/1nm3BkHD99N99c-v-LMj-rA" type="text/html" title="Akira Light Novels"/>
+</entry>
+</feed>

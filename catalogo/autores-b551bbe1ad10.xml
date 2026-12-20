@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Hotami Kamizu</id>
+<title>Hotami Kamizu</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-b551bbe1ad10.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>Easy Death Game in Another World Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-easy-death-game-in-another-world-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-easy-death-game-in-another-world-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/Easy-Death-Game-in-Another-World-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/Easy-Death-Game-in-Another-World-Portada.webp"/>
+<author><name>Hotami Kamizu</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Ecchi" label="Ecchi"/>
+<category term="Harem" label="Harem"/>
+<category term="Romance" label="Romance"/>
+<content type="text">Koichi Kumokiri, un personaje secundario melancólico y soñador, experimenta un extraño suceso durante su clase de informática.
+
+¡Su clase es transportada repentinamente a otro mundo inspirado en su escuela!
+
+Mientras todos los demás están desconcertados, Koichi elige con calma el trabajo de "Asesino".
+
+¡Conquista sin esfuerzo este mundo de juego mortal infestado de monstruos!
+
+En el camino rescata a Ouka, una tasadora con apariencia linda, ¡y ella le confiesa su amor!
+
+Además, una maga blanca angelical, un caballero oscuro genial y una chica de corazón puro con magia elemental se unen al grupo…
+
+¡¿?!
+
+Se obtienen puntos de experiencia mediante actos sexuales, ¡pero las chicas enamoradas son increíblemente proactivas!
+
+¡La segunda entrega de la serie "Easy Otherworld Survival"!</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/15ODF4zWpE-lDli_pD4IV9Q" type="text/html" title="Ichijou Translations y Kyūden Translation"/>
+</entry>
+</feed>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>nextnovels:autores:Tsukishima Syuichi</id>
+<title>Tsukishima Syuichi</title>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="self" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores-2e09c57920c9.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/index.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<link rel="up" href="https://raw.githubusercontent.com/consa963-eng/opds-nextnovels-v2/main/catalogo/autores.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+<entry>
+<title>The Villainous Aristocrat Dominates with Humility and Honesty Novela Ligera en Español</title>
+<id>https://nextnovels.com/descargar-the-villainous-aristocrat-dominates-with-humility-and-honesty-novela-ligera-en-espanol/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<link rel="alternate" href="https://nextnovels.com/descargar-the-villainous-aristocrat-dominates-with-humility-and-honesty-novela-ligera-en-espanol/" type="text/html"/>
+<link rel="http://opds-spec.org/image" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Villainous-Aristocrat-Dominates-with-Humility-and-Honesty-Portada.webp"/>
+<link rel="http://opds-spec.org/image/thumbnail" href="https://nextnovels.com/wp-content/uploads/2026/12/The-Villainous-Aristocrat-Dominates-with-Humility-and-Honesty-Portada.webp"/>
+<author><name>Tsukishima Syuichi</name></author>
+<category term="Acción" label="Acción"/>
+<category term="Aventura" label="Aventura"/>
+<category term="Fantasía" label="Fantasía"/>
+<category term="Harem" label="Harem"/>
+<category term="Shounen" label="Shounen"/>
+<category term="Supernatural" label="Supernatural"/>
+<content type="text">Reencarnar como un noble poderoso debería ser una suerte… salvo cuando ese noble es el villano de un videojuego y casi todas sus rutas terminan en su muerte.
+
+Hollow von Heisenberg conoce el destino que le espera y está decidido a evitarlo. Su estrategia es sencilla: abandonar la arrogancia, entrenar sin descanso y aprovechar sus conocimientos del juego junto con el temible poder del Vacío. Si además consigue impedir que el protagonista se vuelva demasiado fuerte, quizá pueda vivir tranquilo.
+
+Pero alterar la historia tiene consecuencias. Cada desastre que evita lo acerca a personas que nunca pensó salvar, y cada decisión tomada por conveniencia le gana una lealtad que no sabe cómo manejar. Entre conspiraciones, magia prohibida y enemigos formidables, Hollow descubrirá que sobrevivir al papel de villano puede terminar convirtiéndolo en algo muy distinto</content>
+<link rel="http://opds-spec.org/acquisition" href="https://1024terabox.com/s/19VgBrvQhAKKjonb2rFoEhg" type="text/html" title="Kuro Light Novels"/>
+</entry>
+</feed>
